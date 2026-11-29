@@ -60,6 +60,12 @@
    "since": "2026-10-16",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "AfrocultureTV.ci@SD": {
+   "chno": "1118",
+   "name": "Afroculture TV",
+   "since": "2026-11-29",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlGhadTV.eg@SD": {
    "chno": "1260",
    "name": "Al Ghad TV",
@@ -161,6 +167,12 @@
    "name": "Gex TV",
    "since": "2026-11-10",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "GodStandsTV.pk@Main": {
+   "chno": "1226",
+   "name": "God Stands TV",
+   "since": "2026-11-29",
+   "why": "not a playlist"
   },
   "GordonRamsaysHellsKitchen.us@SD": {
    "chno": "873",
@@ -468,6 +480,12 @@
    "since": "2026-11-03",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "TSTV.us@SD": {
+   "chno": "1025",
+   "name": "TSTV",
+   "since": "2026-11-29",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "TalkinLiveClassicsTV.us@SD": {
    "chno": "654",
    "name": "Talkin Live Classics TV",
@@ -729,9 +747,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AfrocultureTV.ci@SD": {
-   "chno": "1117",
+   "chno": "1118",
    "name": "Afroculture TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlGhadTV.eg@SD": {
@@ -745,6 +763,84 @@
    "name": "Ausbiz",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
+  },
+  "BFMAlsace.fr@SD": {
+   "chno": "191",
+   "name": "BFM Alsace",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMBusiness.fr@SD": {
+   "chno": "184",
+   "name": "BFM Business",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMCotedAzur.fr@SD": {
+   "chno": "192",
+   "name": "BFM Cote d'Azur",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMDICIAlpesduSud.fr@SD": {
+   "chno": "193",
+   "name": "BFM DICI Alpes du Sud",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMDICIHauteProvence.fr@SD": {
+   "chno": "194",
+   "name": "BFM DICI Haute-Provence",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMGrandLille.fr@SD": {
+   "chno": "195",
+   "name": "BFM Grand Lille",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMGrandLittoral.fr@SD": {
+   "chno": "196",
+   "name": "BFM Grand Littoral",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMLyon.fr@SD": {
+   "chno": "197",
+   "name": "BFM Lyon",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMMarseille.fr@SD": {
+   "chno": "198",
+   "name": "BFM Marseille",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMNormandie.fr@SD": {
+   "chno": "199",
+   "name": "BFM Normandie",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMTV.fr@SD": {
+   "chno": "183",
+   "name": "BFM TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMTechCo.fr@SD": {
+   "chno": "30",
+   "name": "BFM Tech & Co",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMVar.fr@SD": {
+   "chno": "200",
+   "name": "BFM Var",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "CBS.us@KCCI": {
    "chno": "2292",
@@ -794,17 +890,17 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
-  "EbS.be@SD": {
-   "chno": "1049",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EstrellaTV.us@WMBCTV": {
    "chno": "644",
    "name": "Estrella TV WMBC-TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "FORTTV.ug@SD": {
+   "chno": "1312",
+   "name": "FORT TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
    "chno": "1072",
@@ -843,21 +939,21 @@
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   "GodStandsKidsClubTV.pk@English": {
-   "chno": "1222",
+   "chno": "1223",
    "name": "God Stands Kids Club TV",
-   "runs": 1,
+   "runs": 2,
    "why": "not a playlist"
   },
   "GodStandsTV.pk@English": {
-   "chno": "1226",
+   "chno": "1227",
    "name": "God Stands TV English",
-   "runs": 1,
+   "runs": 2,
    "why": "not a playlist"
   },
   "GodStandsTV.pk@Main": {
-   "chno": "1225",
+   "chno": "1226",
    "name": "God Stands TV",
-   "runs": 2,
+   "runs": 3,
    "why": "not a playlist"
   },
   "GordonRamsaysHellsKitchen.us@SD": {
@@ -866,16 +962,10 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "GreatCommissionTV.ke@SD": {
-   "chno": "1202",
-   "name": "Great Commission TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "HANDICAPTV.fr@SD": {
    "chno": "162",
    "name": "HANDICAP TV",
-   "runs": 1,
+   "runs": 2,
    "why": "URLError: <urlopen error [Errno -3] Try again>"
   },
   "HardKnocksFightingChampionship.pl@SD": {
@@ -883,12 +973,6 @@
    "name": "Hard Knocks Fighting Championship",
    "runs": 3,
    "why": "frozen"
-  },
-  "IsaacTV.pk@SD": {
-   "chno": "1228",
-   "name": "Isaac TV",
-   "runs": 2,
-   "why": "variant HTTPError"
   },
   "JohnnyCarsonTV.us@SD": {
    "chno": "727",
@@ -902,11 +986,23 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "KRCTV.ug@SD": {
+   "chno": "1313",
+   "name": "KRC TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "KaloopyTV.us@SD": {
    "chno": "872",
    "name": "Kaloopy TV",
    "runs": 3,
    "why": "URLError: <urlopen error timed out>"
+  },
+  "KassouaTV.bj@SD": {
+   "chno": "1089",
+   "name": "KassouaTV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "LBFDRTV.cd@SD": {
    "chno": "3772",
@@ -944,6 +1040,18 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
   },
+  "MTV.de@SD": {
+   "chno": "1175",
+   "name": "MTV (Germany)",
+   "runs": 1,
+   "why": "frozen"
+  },
+  "MahaasinTV.tz@SD": {
+   "chno": "1289",
+   "name": "Mahaasin TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "MasterChefsAcademyTV.uk@HD": {
    "chno": "1129",
    "name": "Master Chefs Academy TV",
@@ -978,12 +1086,6 @@
    "chno": "3955",
    "name": "Mooz Retro",
    "runs": 3,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "MyCinemaEurope.ch@SD": {
-   "chno": "1137",
-   "name": "My Cinema Europe",
-   "runs": 1,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MyZenTV.fr@SD": {
@@ -1071,9 +1173,9 @@
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   "PointeTV.ag@SD": {
-   "chno": "1147",
+   "chno": "1148",
    "name": "Pointe TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "QVCStyleUK.uk": {
@@ -1088,18 +1190,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "QatarTelevision.qa@SD": {
-   "chno": "271",
-   "name": "Qatar Television",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "QatarTelevision2.qa@SD": {
-   "chno": "272",
-   "name": "Qatar Television 2",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "RCTV3.us@SD": {
    "chno": "1031",
    "name": "RCTV3",
@@ -1107,9 +1197,9 @@
    "why": "frozen"
   },
   "RadioTeleGinen.ht@SD": {
-   "chno": "1108",
+   "chno": "1109",
    "name": "Radio Tele Ginen",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTelePuissance.us@SD": {
@@ -1217,8 +1307,14 @@
   "TSTV.us@SD": {
    "chno": "1025",
    "name": "TSTV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "TV1.rw@SD": {
+   "chno": "1256",
+   "name": "TV1 (Rwanda)",
+   "runs": 1,
+   "why": "frozen"
   },
   "TalkinLiveClassicsTV.us@SD": {
    "chno": "654",
@@ -1394,6 +1490,12 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
+  "US2000012KX": {
+   "chno": "718",
+   "name": "Genie K-Drama",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
   "UniversalComedy.us@SD": {
    "chno": "2026",
    "name": "Universal Comedy",
@@ -1421,9 +1523,9 @@
   "viaTelePaese.fr@SD": {
    "chno": "181",
    "name": "viaTelePaese",
-   "runs": 1,
+   "runs": 2,
    "why": "URLError: <urlopen error [Errno -3] Try again>"
   }
  },
- "last_run": "2026-11-29T02:37:23"
+ "last_run": "2026-11-29T14:37:24"
 }
