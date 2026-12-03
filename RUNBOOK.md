@@ -159,6 +159,30 @@ If the first stops answering, the allow-list has moved: read what the player sen
 player and what is deliberately not. Offline tests that pin all of it:
 `node --test worker/test/player.test.mjs`.
 
+**Where the player's behaviour comes from** (the trail that found the 2026-12-03 fix; start
+here if EasyBroadcast changes something). Download these and *read* them - grep, don't run.
+
+- `https://snrtlive.ma/fr/<channel>` holds `<iframe src="https://snrt.player.easybroadcast.io/events/<event>">`.
+- That page is a small Nuxt app. Its inline `window.__NUXT__.config` names `TOKEN_SERVER_URL`
+  and `TOKEN_TYPE` (`easy_b`); the scripts it loads are under `/_nuxt/`.
+- The token logic is in one of those chunks - find it with `grep -l _fetchEasyBToken *.js`
+  (the file names are hashed and change on every release). `_fetchEasyBToken` is the token
+  request, `updateUrlWithTokenParams` how it lands on a playlist URL, `notifyCdnRejection` the
+  reaction to a CDN 403. The CDN token manager is configured with `srcInTokenRequest: true`.
+- `https://snrt.player.easybroadcast.io/api/events/<event>` is the player's event API: `stream`
+  (the DVR master), `stream_no_timeshift`, `token_authentication`. Compare it with the Worker's
+  `SNRT` table if a channel stops resolving.
+
+Checked 2026-12-03, deployed from `a2ccc15`: all nine SNRT channels played through the normal
+proxied path (master, variant, segment) on the live Worker, no fallback. Not checked: playback
+on the boxes themselves. The Medi1 events behind `/f/` (`83_medi1tv-*`) are open - no token, no
+Referer needed - so none of this applies to them.
+
+To run the Worker in the real Workers runtime without deploying, `npm i miniflare` somewhere
+outside the repo and pass the file as `script`, with an `outboundService` that forwards to
+`fetch`. The `workerd` it installs lagged `wrangler.toml`'s compatibility date on 2026-12-03
+(newest supported 2026-08-06, file asks 2026-09-01), so give the harness the older date.
+
 **The SNRT fallback.** When the CDN block-pages this Worker for an event (arryadia-tnt), the
 master is synthesised from the fixed 480/360/240 ladder and its variants point at
 `/snrt/<slug>/v/<h>p.m3u8`, which answers with a **302** to the CDN carrying a token minted at
