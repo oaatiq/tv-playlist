@@ -138,6 +138,27 @@ XCIPTV. Both 502s name their own cause now, which is what the diagnostic text in
 Test before trusting a new `/h/` route: fetch master → variant → first segment, not just the
 master. Both of these failed only at the variant.
 
+**The SNRT token handshake.** The Worker talks to EasyBroadcast the way EasyBroadcast's own
+player does - the hosted one snrtlive.ma embeds, `snrt.player.easybroadcast.io`. It asks the
+token service for the player's `event.stream`, carries the player's browser headers
+(`PLAYER_HEADERS`), puts `token`, `expires` and `token_path` on every playlist request, and
+mints a new token after a CDN 403. The token service keeps a **Referer allow-list**: without the
+player's (or snrtlive.ma's) it answers a 403 bunny.net page, and every `/snrt/` route says
+`502 token service 403 after 3 tries` - which is what all of them said on 2026-12-03, before
+the Worker sent a Referer. Check the service itself before theorising:
+
+```sh
+U='https://token.easybroadcast.io/all?url=https%3A%2F%2Fcdn.live.easybroadcast.io%2Fabr_corp%2F73_aloula_w1dqfwm%2Fplaylist_dvr.m3u8'
+curl -s -H 'Referer: https://snrt.player.easybroadcast.io/' "$U"   # token=...&token_path=...&expires=...
+curl -s -o /dev/null -w '%{http_code}\n' "$U"                      # 403 - no Referer
+```
+
+If the first stops answering, the allow-list has moved: read what the player sends now
+(`https://snrt.player.easybroadcast.io/events/<event>`, its `_nuxt` bundles) and update
+`PLAYER_HEADERS`. The comment above it in `worker/src/index.js` lists what is copied from the
+player and what is deliberately not. Offline tests that pin all of it:
+`node --test worker/test/player.test.mjs`.
+
 **The SNRT fallback.** When the CDN block-pages this Worker for an event (arryadia-tnt), the
 master is synthesised from the fixed 480/360/240 ladder and its variants point at
 `/snrt/<slug>/v/<h>p.m3u8`, which answers with a **302** to the CDN carrying a token minted at
