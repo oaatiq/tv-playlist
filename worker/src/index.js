@@ -4,7 +4,9 @@
 // The master's variant paths are relative, so a token appended once is lost on the variant
 // request. This Worker mints and caches the token, serves the master and variant playlists
 // itself, and rewrites segment URIs to absolute CDN URLs, so video goes straight from the
-// CDN to the box and only the small playlists pass through here.
+// CDN to the box and only the small playlists pass through here. It talks to EasyBroadcast
+// the way EasyBroadcast's own player does (see "The EasyBroadcast player" below): the token
+// service turns away anything that does not.
 //
 // Télé Maroc's Cloudflare Stream URL is signed (JWT in the path, ~12 h). /telemaroc.m3u8
 // resolves it from telemaroc.tv the same way the Catch-up TV & More add-on does and redirects.
@@ -16,6 +18,68 @@
 const CDN = 'https://cdn.live.easybroadcast.io/abr_corp/';
 const FEEDS_API = 'https://snrtlive.atlashoster.net/api/feeds-by-category?lang=fr&category=3';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36';
+
+// ---- The EasyBroadcast player ------------------------------------------------------------
+//
+// snrtlive.ma has no player of its own: every channel page is an iframe onto EasyBroadcast's
+// hosted one, https://snrt.player.easybroadcast.io/events/<event>, an hls.js build with a CDN
+// token manager set to token type `easy_b`. It is the one client the token service and the
+// CDN were made for, so the SNRT code below does what it does, headers included. Read from
+// its source and measured against the live services on 2026-12-03:
+//
+//  1. It gets a token with a plain browser fetch,
+//       GET https://token.easybroadcast.io/all?url=<encoded event.stream>
+//     so the request carries the iframe's Origin and Referer. The service keeps a Referer
+//     allow-list (hotlink protection): the player's and snrtlive.ma's pass; no Referer, an
+//     unknown site's, or an Origin on its own, get a 403 bunny.net block page. This Worker
+//     used to send a User-Agent and nothing else, and on 2026-12-03 every /snrt/ route
+//     answered `502 token service 403`. The reply is `token=..&token_path=/abr_corp/<event>
+//     &expires=<unix>`. event.stream is the DVR master (playlist_dvr.m3u8); token_path is the
+//     event's directory, so that token is good for playlist.m3u8 and every variant as well.
+//  2. Every .m3u8 it loads - master, variant, each reload of the media playlist - goes through
+//     the token manager, which sets token, expires and token_path on the URL, in that order.
+//     Segments are not signed (easy_b leaves signSegmentsWithCdnToken off). The CDN checks the
+//     token and nothing else - no Origin, no Referer - but the player sends both, so do we.
+//  3. A token is reused until 30 s before it expires.
+//  4. A 403 from the token service is retried, three attempts in all. The player waits 10 s
+//     between them; a box is waiting on this answer, so TOKEN_RETRY_MS is shorter.
+//  5. A 403 from the CDN on a playlist drops the token and mints a new one, at most three
+//     times running.
+//
+// What the player does that this Worker deliberately does not:
+//
+//  - Skip the token when its event API says `token_authentication: false`. arryadia-tnt says
+//    exactly that and its CDN answers 403 without a token all the same (2026-12-03), so the
+//    original player cannot play it and this Worker, which always sends one, can.
+//  - Share one in-flight token request between callers. Fine inside one tab; in a Worker a
+//    pending promise belongs to the request that began it, and awaiting it from another can
+//    hang or throw. Only settled tokens are shared, through the `tokens` map.
+//  - Talk to the stats host and the manager websocket (manager.kube.easybroadcast.fr) that it
+//    is configured with. Measured: the token, the playlists and the segments are all served
+//    without them.
+//
+// The headers are what a browser sends for a request from that iframe to
+// token.easybroadcast.io or cdn.live.easybroadcast.io: same site, different origin. Only the
+// Referer is enforced; the rest keeps the profile in one piece, client hints agreeing with
+// the User-Agent.
+const PLAYER_ORIGIN = 'https://snrt.player.easybroadcast.io';
+const PLAYER_HEADERS = {
+  'User-Agent': UA,
+  'Accept': '*/*',
+  'Accept-Language': 'fr-FR,fr;q=0.9,en;q=0.8',
+  'Origin': PLAYER_ORIGIN,
+  'Referer': PLAYER_ORIGIN + '/',
+  'Sec-Fetch-Dest': 'empty',
+  'Sec-Fetch-Mode': 'cors',
+  'Sec-Fetch-Site': 'same-site',
+  'sec-ch-ua': '"Chromium";v="124", "Google Chrome";v="124", "Not-A.Brand";v="99"',
+  'sec-ch-ua-mobile': '?0',
+  'sec-ch-ua-platform': '"Windows"',
+};
+const TOKEN_API = 'https://token.easybroadcast.io/all';
+const TOKEN_MARGIN_S = 30;   // the player's expirationMarginInSeconds
+const TOKEN_ATTEMPTS = 3;    // its maxRetries
+const TOKEN_RETRY_MS = 2000; // its retryInterval, 10000
 
 // slug -> EasyBroadcast event. Re-read from the SNRT API if an event stops resolving.
 const SNRT = {
@@ -126,24 +190,61 @@ const ALOULA = {
   'sunna': 6, // Al Sunnah Al Nabawiyah TV - Masjid an-Nabawi, Madinah, live 24 h
 };
 
-const tokens = new Map(); // event -> { q, until }
+const tokens = new Map(); // event -> { token, expires, tokenPath, until }
 const events = new Map(); // slug -> event, overrides SNRT after an API refresh
 let teleMaroc = null;     // { url, until }
 
 const HLS = { 'content-type': 'application/vnd.apple.mpegurl', 'cache-control': 'no-store' };
 const middle = (event) => event.split('_').slice(1, -1).join('_'); // 73_arryadia-tnt_zcmwjdc -> arryadia-tnt
 
+// The replies the player's token manager reads: a query string (what the service sends today)
+// or JSON. It also accepts a bare URL; this service does not send one, and handling it would
+// mean the player's path-rewriting too, so that stays an error with the body in it.
+function parseToken(text) {
+  const body = text.trim();
+  let p = null;
+  if (body.startsWith('{')) {
+    try { p = JSON.parse(body); } catch { /* reported below */ }
+  } else {
+    p = Object.fromEntries(new URLSearchParams(body.replace(/^\?/, '')));
+  }
+  const get = (k) => (p && p[k] != null && p[k] !== '' ? String(p[k]) : null);
+  const token = get('token');
+  if (!token) throw new Error('token service said ' + JSON.stringify(body.slice(0, 120)));
+  const unix = Number(get('expires'));
+  const expires = Number.isFinite(unix) && unix > 0 ? unix : null;
+  // No expiry given: the old hour, but not announced to the CDN in a made-up `expires`.
+  const until = ((expires ?? Date.now() / 1000 + 3600) - TOKEN_MARGIN_S) * 1000;
+  return { token, expires, tokenPath: get('token_path'), until };
+}
+
+// Q.appendTokenParams in the player: stale token parameters out, the fresh ones in, in the
+// order the player sets them.
+function withToken(url, t) {
+  const u = new URL(url);
+  for (const k of ['token', 'expires', 'token_path']) u.searchParams.delete(k);
+  u.searchParams.set('token', t.token);
+  if (t.expires !== null) u.searchParams.set('expires', String(t.expires));
+  if (t.tokenPath) u.searchParams.set('token_path', t.tokenPath);
+  return u.href;
+}
+
 async function token(event) {
   const cached = tokens.get(event);
-  if (cached && cached.until > Date.now()) return cached.q;
-  const r = await fetch('https://token.easybroadcast.io/all?url=' + encodeURIComponent(CDN + event + '/playlist.m3u8'),
-    { headers: { 'User-Agent': UA } });
-  if (!r.ok) throw new Error('token service ' + r.status);
-  const q = (await r.text()).trim();
-  if (!q.startsWith('token=')) throw new Error('token service said ' + JSON.stringify(q.slice(0, 120)));
-  const expires = Number(new URLSearchParams(q).get('expires')) * 1000 || Date.now() + 3600e3;
-  tokens.set(event, { q, until: expires - 5 * 60e3 });
-  return q;
+  if (cached && cached.until > Date.now()) return cached;
+
+  const stream = CDN + event + '/playlist_dvr.m3u8'; // what the player calls event.stream
+  let r;
+  for (let attempt = 1; ; attempt++) {
+    r = await fetch(TOKEN_API + '?url=' + encodeURIComponent(stream), { headers: PLAYER_HEADERS });
+    if (r.status !== 403 || attempt >= TOKEN_ATTEMPTS) break;
+    await r.text().catch(() => '');
+    await new Promise((done) => setTimeout(done, TOKEN_RETRY_MS));
+  }
+  if (!r.ok) throw new Error('token service ' + r.status + (r.status === 403 ? ' after ' + TOKEN_ATTEMPTS + ' tries' : ''));
+  const fresh = parseToken(await r.text());
+  tokens.set(event, fresh);
+  return fresh;
 }
 
 async function refreshEvents() {
@@ -166,7 +267,7 @@ const LADDER = [
 ];
 
 async function upstream(event, path) {
-  return fetch(CDN + event + '/' + path + '?' + (await token(event)), { headers: { 'User-Agent': UA } });
+  return fetch(withToken(CDN + event + '/' + path, await token(event)), { headers: PLAYER_HEADERS });
 }
 
 async function snrt(slug, variant) {
@@ -184,7 +285,7 @@ async function snrt(slug, variant) {
 
   let res = await attempt();
   for (let i = 0; i < 3 && !res.usable && res.status === 403; i++) {
-    tokens.delete(event); // a fresh token, and a fresh roll of the egress dice
+    tokens.delete(event); // the player's answer to a CDN 403: a fresh token, at most three times
     res = await attempt();
   }
   if (!variant && !res.usable && (res.status === 404 || res.status === 410)) { // event renamed
@@ -343,8 +444,8 @@ export default {
       m = pathname.match(/^\/snrt\/([a-z0-9-]+)\/v\/(\d+)p\.m3u8$/); // fallback variant
       if (m && SNRT[m[1]]) {
         const event = events.get(m[1]) || SNRT[m[1]];
-        return Response.redirect(CDN + event + '/corp/' + event + '_' + m[2]
-          + 'p/chunks.m3u8?' + (await token(event)), 302);
+        return Response.redirect(withToken(CDN + event + '/corp/' + event + '_' + m[2]
+          + 'p/chunks.m3u8', await token(event)), 302);
       }
       if (pathname === '/telemaroc.m3u8') return Response.redirect(await teleMarocUrl(), 302);
       m = pathname.match(/^\/aloula\/([a-z0-9-]+)\.m3u8$/);
