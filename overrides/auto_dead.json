@@ -1,5 +1,11 @@
 {
  "dead": {
+  "1KZNTV.za@SD": {
+   "chno": "1255",
+   "name": "1KZN TV",
+   "since": "2026-12-04",
+   "why": "URLError: <urlopen error [Errno -3] Try again>"
+  },
   "ABC.us@KGTV": {
    "chno": "942",
    "name": "ABC KGTV",
@@ -120,6 +126,12 @@
    "since": "2026-12-02",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "CapeTownTV.za@SD": {
+   "chno": "1259",
+   "name": "Cape Town TV",
+   "since": "2026-12-04",
+   "why": "URLError: <urlopen error [Errno -3] Try again>"
+  },
   "CapuchinTV.ke@SD": {
    "chno": "1189",
    "name": "Capuchin TV",
@@ -156,11 +168,23 @@
    "since": "2026-11-03",
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
+  "EbonyTVbyLionsgate.us@SD": {
+   "chno": "675",
+   "name": "Ebony TV by Lionsgate",
+   "since": "2026-12-04",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "EstrellaTV.us@WMBCTV": {
    "chno": "644",
    "name": "Estrella TV WMBC-TV",
    "since": "2026-11-09",
    "why": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "Evtele.cg@SD": {
+   "chno": "1115",
+   "name": "Ev-tele",
+   "since": "2026-12-04",
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
    "chno": "1072",
@@ -233,6 +257,12 @@
    "name": "Hard Knocks Fighting Championship",
    "since": "2026-10-17",
    "why": "frozen"
+  },
+  "HypeVisualRadio.nl@SD": {
+   "chno": "1206",
+   "name": "Hype Visual Radio",
+   "since": "2026-12-04",
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "JohnnyCarsonTV.us@SD": {
    "chno": "727",
@@ -438,12 +468,6 @@
    "since": "2026-10-27",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "RadioTeleGinen.ht@SD": {
-   "chno": "1100",
-   "name": "Radio Tele Ginen",
-   "since": "2026-12-03",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "RadioTelePuissance.us@SD": {
    "chno": "1131",
    "name": "Radio Tele Puissance",
@@ -539,6 +563,18 @@
    "name": "Shemaroo Bollywood",
    "since": "2026-11-13",
    "why": "not a playlist"
+  },
+  "SowetoTV.za@SD": {
+   "chno": "1256",
+   "name": "Soweto TV",
+   "since": "2026-12-04",
+   "why": "URLError: <urlopen error [Errno -3] Try again>"
+  },
+  "StrykTV.us@HD": {
+   "chno": "799",
+   "name": "Stryk TV",
+   "since": "2026-12-04",
+   "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
   },
   "TCT.us@SD": {
    "chno": "1011",
@@ -738,6 +774,12 @@
    "since": "2026-11-20",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "TshwaneTV.za@SD": {
+   "chno": "1257",
+   "name": "Tshwane TV",
+   "since": "2026-12-04",
+   "why": "URLError: <urlopen error [Errno -3] Try again>"
+  },
   "TurismoHD.do@HD": {
    "chno": "1207",
    "name": "Turismo HD",
@@ -762,18 +804,48 @@
    "since": "2026-11-20",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "XITEHits.nl@Germany": {
+   "chno": "1163",
+   "name": "XITE Hits Germany",
+   "since": "2026-12-04",
+   "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
+  },
+  "XITEHits.nl@NL": {
+   "chno": "1207",
+   "name": "XITE Hits",
+   "since": "2026-12-04",
+   "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
+  },
+  "XITEJustChill.nl@US": {
+   "chno": "805",
+   "name": "XITE Just Chill",
+   "since": "2026-12-04",
+   "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
+  },
+  "XITERockxMetal.nl@US": {
+   "chno": "806",
+   "name": "XITE Rock x Metal",
+   "since": "2026-12-04",
+   "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
+  },
   "ZeeOne.uk@UK": {
    "chno": "347",
    "name": "Zee One",
    "since": "2026-11-25",
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
+  },
+  "viaTelePaese.fr@SD": {
+   "chno": "180",
+   "name": "viaTelePaese",
+   "since": "2026-12-04",
+   "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
  "failing": {
   "1KZNTV.za@SD": {
-   "chno": "1258",
+   "chno": "1255",
    "name": "1KZN TV",
-   "runs": 2,
+   "runs": 3,
    "why": "URLError: <urlopen error [Errno -3] Try again>"
   },
   "ABC.us@KGTV": {
@@ -848,6 +920,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "runs": 2,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlMasriyah.eg@SD": {
    "chno": "226",
    "name": "Al Masriyah",
@@ -863,7 +941,7 @@
   "AsharqNews.sa@SD": {
    "chno": "202",
    "name": "Asharq News",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AusbizTV.au": {
@@ -872,10 +950,88 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
+  "BFMAlsace.fr@SD": {
+   "chno": "189",
+   "name": "BFM Alsace",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMBusiness.fr@SD": {
+   "chno": "182",
+   "name": "BFM Business",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMCotedAzur.fr@SD": {
+   "chno": "190",
+   "name": "BFM Cote d'Azur",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMDICIAlpesduSud.fr@SD": {
+   "chno": "191",
+   "name": "BFM DICI Alpes du Sud",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMDICIHauteProvence.fr@SD": {
+   "chno": "192",
+   "name": "BFM DICI Haute-Provence",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMGrandLille.fr@SD": {
+   "chno": "193",
+   "name": "BFM Grand Lille",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMGrandLittoral.fr@SD": {
+   "chno": "194",
+   "name": "BFM Grand Littoral",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMLyon.fr@SD": {
+   "chno": "195",
+   "name": "BFM Lyon",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMMarseille.fr@SD": {
+   "chno": "196",
+   "name": "BFM Marseille",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMNormandie.fr@SD": {
+   "chno": "197",
+   "name": "BFM Normandie",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMTV.fr@SD": {
+   "chno": "181",
+   "name": "BFM TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMTechCo.fr@SD": {
+   "chno": "30",
+   "name": "BFM Tech & Co",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMVar.fr@SD": {
+   "chno": "198",
+   "name": "BFM Var",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "BritBoxMysteries.us@SD": {
    "chno": "811",
    "name": "BritBox Mysteries",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CBS.us@KCCI": {
@@ -909,9 +1065,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "CapeTownTV.za@SD": {
-   "chno": "1262",
+   "chno": "1259",
    "name": "Cape Town TV",
-   "runs": 2,
+   "runs": 3,
    "why": "URLError: <urlopen error [Errno -3] Try again>"
   },
   "CapuchinTV.ke@SD": {
@@ -920,10 +1076,22 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "ChampionTV.ci@SD": {
+   "chno": "1104",
+   "name": "Champion TV",
+   "runs": 1,
+   "why": "not a playlist"
+  },
+  "ChandelTV.tg@SD": {
+   "chno": "1129",
+   "name": "Chandel TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "ColdCaseFiles.us@SD": {
    "chno": "708",
    "name": "Cold Case Files",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "D3TV.ml@SD": {
@@ -947,7 +1115,7 @@
   "DogtheBountyHunter.us@US": {
    "chno": "712",
    "name": "Dog the Bounty Hunter",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "DubaiTVInternational.ae@SD": {
@@ -962,10 +1130,16 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
+  "EbS.be@SD": {
+   "chno": "1041",
+   "name": "EbS",
+   "runs": 1,
+   "why": "frozen"
+  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "EstrellaTV.us@WMBCTV": {
@@ -975,15 +1149,15 @@
    "why": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "Evtele.cg@SD": {
-   "chno": "1118",
+   "chno": "1115",
    "name": "Ev-tele",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FORTTV.ug@SD": {
-   "chno": "1298",
+   "chno": "1295",
    "name": "FORT TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1052,6 +1226,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "GreatCommissionTV.ke@SD": {
+   "chno": "1189",
+   "name": "Great Commission TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "HardKnocksFightingChampionship.pl@SD": {
    "chno": "3935",
    "name": "Hard Knocks Fighting Championship",
@@ -1059,9 +1239,9 @@
    "why": "frozen"
   },
   "HypeVisualRadio.nl@SD": {
-   "chno": "1209",
+   "chno": "1206",
    "name": "Hype Visual Radio",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "JohnnyCarsonTV.us@SD": {
@@ -1074,12 +1254,6 @@
    "chno": "982",
    "name": "KNXV-TV 61.1",
    "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "KRCTV.ug@SD": {
-   "chno": "1299",
-   "name": "KRC TV",
-   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KaloopyTV.us@SD": {
@@ -1106,17 +1280,17 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "LCP.fr@SD": {
-   "chno": "38",
-   "name": "LCP",
-   "runs": 1,
-   "why": "frozen"
-  },
   "LaVozdeJesusHD.do@HD": {
    "chno": "1209",
    "name": "La Voz de Jesus HD",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "LauraDaveMediaTV.cm@SD": {
+   "chno": "1085",
+   "name": "Laura Dave Media TV",
+   "runs": 1,
+   "why": "frozen"
   },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
@@ -1135,6 +1309,12 @@
    "name": "Living Faith TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "MBCLoud.sa@SD": {
+   "chno": "1246",
+   "name": "MBC Loud",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MNT.us@WWORTV": {
    "chno": "1002",
@@ -1265,7 +1445,7 @@
   "NorCastWeather.us@HD": {
    "chno": "541",
    "name": "NorCast Weather",
-   "runs": 1,
+   "runs": 2,
    "why": "variant HTTP 200"
   },
   "PanafricanMediaTV.cm@SD": {
@@ -1273,12 +1453,6 @@
    "name": "Panafrican Media TV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "PointeTV.ag@SD": {
-   "chno": "1138",
-   "name": "Pointe TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "QVCStyleUK.uk": {
    "chno": "1697",
@@ -1289,12 +1463,6 @@
   "QVCUK.uk": {
    "chno": "1698",
    "name": "QVC UK Ⓢ",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "RadioTeleGinen.ht@SD": {
-   "chno": "1100",
-   "name": "Radio Tele Ginen",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
@@ -1395,15 +1563,15 @@
    "why": "not a playlist"
   },
   "SowetoTV.za@SD": {
-   "chno": "1259",
+   "chno": "1256",
    "name": "Soweto TV",
-   "runs": 2,
+   "runs": 3,
    "why": "URLError: <urlopen error [Errno -3] Try again>"
   },
   "StrykTV.us@HD": {
    "chno": "799",
    "name": "Stryk TV",
-   "runs": 2,
+   "runs": 3,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
   },
   "TCT.us@SD": {
@@ -1429,6 +1597,12 @@
    "name": "TSTV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "TV1.rw@SD": {
+   "chno": "1239",
+   "name": "TV1 (Rwanda)",
+   "runs": 1,
+   "why": "frozen"
   },
   "TVCBenin.bj@SD": {
    "chno": "1081",
@@ -1605,9 +1779,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TshwaneTV.za@SD": {
-   "chno": "1260",
+   "chno": "1257",
    "name": "Tshwane TV",
-   "runs": 2,
+   "runs": 3,
    "why": "URLError: <urlopen error [Errno -3] Try again>"
   },
   "TurismoHD.do@HD": {
@@ -1629,9 +1803,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "VAMTV.cw@SD": {
-   "chno": "1152",
+   "chno": "1149",
    "name": "VAM TV",
-   "runs": 1,
+   "runs": 2,
    "why": "not a playlist"
   },
   "WantedDeadorAlive.us@SD": {
@@ -1641,27 +1815,27 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "XITEHits.nl@Germany": {
-   "chno": "1166",
+   "chno": "1163",
    "name": "XITE Hits Germany",
-   "runs": 2,
+   "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "XITEHits.nl@NL": {
-   "chno": "1210",
+   "chno": "1207",
    "name": "XITE Hits",
-   "runs": 2,
+   "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "XITEJustChill.nl@US": {
    "chno": "805",
    "name": "XITE Just Chill",
-   "runs": 2,
+   "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "XITERockxMetal.nl@US": {
    "chno": "806",
    "name": "XITE Rock x Metal",
-   "runs": 2,
+   "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "ZeeOne.uk@UK": {
@@ -1673,9 +1847,9 @@
   "viaTelePaese.fr@SD": {
    "chno": "180",
    "name": "viaTelePaese",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "last_run": "2026-12-03T14:37:38"
+ "last_run": "2026-12-04T02:37:36"
 }
