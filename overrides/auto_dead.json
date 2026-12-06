@@ -78,16 +78,16 @@
    "since": "2026-10-13",
    "why": "frozen"
   },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "since": "2026-12-06",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlMasriyah.eg@SD": {
    "chno": "226",
    "name": "Al Masriyah",
    "since": "2026-12-01",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "AlkhuzamaRadio.sa@SD": {
-   "chno": "210",
-   "name": "Alkhuzama Radio",
-   "since": "2026-12-05",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlwesamTV.sa@SD": {
@@ -323,12 +323,6 @@
    "name": "La Voz de Jesus HD",
    "since": "2026-11-10",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "LauraDaveMediaTV.cm@SD": {
-   "chno": "1076",
-   "name": "Laura Dave Media TV",
-   "since": "2026-12-06",
-   "why": "frozen"
   },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
@@ -951,9 +945,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlAlamAlYawm.sa@SD": {
-   "chno": "204",
+   "chno": "205",
    "name": "Al Alam Al Yawm",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlGhadTV.eg@SD": {
@@ -965,18 +959,12 @@
   "AlMaghribia.ma": {
    "chno": "18",
    "name": "Al Maghribia HD (backup)",
-   "runs": 2,
+   "runs": 4,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
    "chno": "226",
    "name": "Al Masriyah",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "AlkhuzamaRadio.sa@SD": {
-   "chno": "210",
-   "name": "Alkhuzama Radio",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
@@ -1040,6 +1028,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "ChampionTV.ci@SD": {
+   "chno": "1095",
+   "name": "Champion TV",
+   "runs": 1,
+   "why": "not a playlist"
+  },
   "ColdCaseFiles.us@SD": {
    "chno": "706",
    "name": "Cold Case Files",
@@ -1083,15 +1077,9 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "ERiTV1.er@SD": {
-   "chno": "1142",
+   "chno": "1144",
    "name": "ERi-TV 1",
-   "runs": 1,
-   "why": "frozen"
-  },
-  "EbS.be@SD": {
-   "chno": "1031",
-   "name": "EbS",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "EbonyTVbyLionsgate.us@SD": {
@@ -1106,12 +1094,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
   },
-  "Evtele.cg@SD": {
-   "chno": "1105",
-   "name": "Ev-tele",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "FRBC4700001XG": {
    "chno": "1072",
    "name": "Génération Sitcoms",
@@ -1123,6 +1105,12 @@
    "name": "Alerte à Malibu",
    "runs": 3,
    "why": "frozen"
+  },
+  "ForYouTV.cm@SD": {
+   "chno": "1073",
+   "name": "For You TV",
+   "runs": 1,
+   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   "Fox.us@KCPQ": {
    "chno": "990",
@@ -1176,12 +1164,6 @@
    "chno": "873",
    "name": "Gordon Ramsay's Hell's Kitchen",
    "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "GreatCommissionTV.ke@SD": {
-   "chno": "1177",
-   "name": "Great Commission TV",
-   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "HardKnocksFightingChampionship.pl@SD": {
@@ -1238,12 +1220,6 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
-  "LauraDaveMediaTV.cm@SD": {
-   "chno": "1076",
-   "name": "Laura Dave Media TV",
-   "runs": 3,
-   "why": "frozen"
-  },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
    "name": "Little Guyana TV",
@@ -1261,6 +1237,12 @@
    "name": "Living Faith TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "LollywoodHDTV.cd@SD": {
+   "chno": "1078",
+   "name": "Lollywood HD TV",
+   "runs": 1,
+   "why": "not a playlist"
   },
   "MBCLoud.sa@SD": {
    "chno": "1231",
@@ -1310,11 +1292,11 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "MorningCloudTV.ke@SD": {
-   "chno": "1176",
-   "name": "Morning Cloud TV",
+  "MyCinemaEurope.ch@SD": {
+   "chno": "1116",
+   "name": "My Cinema Europe",
    "runs": 1,
-   "why": "variant HTTPError"
+   "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MyZenTV.fr@SD": {
    "chno": "1110",
@@ -1392,6 +1374,12 @@
    "chno": "560",
    "name": "News12 New York",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "NidaeAlIslamRadio.sa@SD": {
+   "chno": "226",
+   "name": "Nidae AlIslam Radio",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "NorCastWeather.us@HD": {
@@ -1554,6 +1542,12 @@
    "chno": "663",
    "name": "TMZ",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "TR24Television.cm@SD": {
+   "chno": "1074",
+   "name": "TR24 Television",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TSTV.us@SD": {
@@ -1797,5 +1791,5 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "last_run": "2026-12-06T02:37:16"
+ "last_run": "2026-12-06T14:37:24"
 }
