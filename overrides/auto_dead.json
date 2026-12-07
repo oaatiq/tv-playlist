@@ -72,12 +72,6 @@
    "since": "2026-10-16",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "AlAlamAlYawm.sa@SD": {
-   "chno": "203",
-   "name": "Al Alam Al Yawm",
-   "since": "2026-12-07",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "AlGhadTV.eg@SD": {
    "chno": "1260",
    "name": "Al Ghad TV",
@@ -396,6 +390,12 @@
    "since": "2026-10-21",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "MyCinemaEurope.ch@SD": {
+   "chno": "1118",
+   "name": "My Cinema Europe",
+   "since": "2026-12-07",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "MyZenTV.fr@SD": {
    "chno": "1110",
    "name": "MyZen TV",
@@ -472,6 +472,12 @@
    "chno": "560",
    "name": "News12 New York",
    "since": "2026-10-29",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "NidaeAlIslamRadio.sa@SD": {
+   "chno": "226",
+   "name": "Nidae AlIslam Radio",
+   "since": "2026-12-07",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "PanafricanMediaTV.cm@SD": {
@@ -564,12 +570,6 @@
    "since": "2026-12-03",
    "why": "HTTPError: HTTP Error 503: Backend unavailable, connection timeout"
   },
-  "RiddimHopeTV.tt@SD": {
-   "chno": "1272",
-   "name": "Riddim & Hope TV",
-   "since": "2026-12-06",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "SCorbyTV.us@HD": {
    "chno": "2093",
    "name": "S Corby TV",
@@ -628,6 +628,12 @@
    "chno": "663",
    "name": "TMZ",
    "since": "2026-11-20",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "TR24Television.cm@SD": {
+   "chno": "1075",
+   "name": "TR24 Television",
+   "since": "2026-12-07",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TSTV.us@SD": {
@@ -926,6 +932,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "AWEPlus.us@KPVMLD": {
+   "chno": "929",
+   "name": "AWE Plus KPVM-LD",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AbdulmajeedAbdullah.sa@SD": {
    "chno": "1210",
    "name": "Abdulmajeed Abdullah",
@@ -945,15 +957,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AfrocultureTV.ci@SD": {
-   "chno": "1097",
+   "chno": "1099",
    "name": "Afroculture TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "AlAlamAlYawm.sa@SD": {
-   "chno": "203",
-   "name": "Al Alam Al Yawm",
-   "runs": 3,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlGhadTV.eg@SD": {
@@ -1016,12 +1022,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "CCTV.us@SD": {
-   "chno": "984",
-   "name": "CC-TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "CapeTownTV.za@SD": {
    "chno": "1259",
    "name": "Cape Town TV",
@@ -1034,11 +1034,11 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "CityofPompanoBeach.us@SD": {
-   "chno": "509",
-   "name": "City of Pompano Beach",
+  "ChampionTV.ci@SD": {
+   "chno": "1097",
+   "name": "Champion TV",
    "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
+   "why": "not a playlist"
   },
   "ColdCaseFiles.us@SD": {
    "chno": "706",
@@ -1057,12 +1057,6 @@
    "name": "DellaTV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "DeluxeDance.de@SD": {
-   "chno": "1152",
-   "name": "Deluxe Dance",
-   "runs": 1,
-   "why": "frozen"
   },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
@@ -1094,16 +1088,16 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1030",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "Esaie45Tele.cg@SD": {
+   "chno": "1108",
+   "name": "Esaie 45 Tele",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "EstrellaTV.us@WMBCTV": {
@@ -1111,18 +1105,6 @@
    "name": "Estrella TV WMBC-TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
-  },
-  "Europe1TV.fr@HD": {
-   "chno": "35",
-   "name": "Europe 1 TV",
-   "runs": 1,
-   "why": "variant HTTPError"
-  },
-  "Evtele.cg@SD": {
-   "chno": "1105",
-   "name": "Ev-tele",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
    "chno": "1072",
@@ -1136,12 +1118,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "ForYouTV.cm@SD": {
-   "chno": "1072",
-   "name": "For You TV",
-   "runs": 2,
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
   "Fox.us@KCPQ": {
    "chno": "990",
    "name": "Fox (United States) KCPQ",
@@ -1153,6 +1129,12 @@
    "name": "Francophonie24",
    "runs": 3,
    "why": "URLError: <urlopen error timed out>"
+  },
+  "GB1000002RV": {
+   "chno": "361",
+   "name": "60 Days in Jail",
+   "runs": 1,
+   "why": "frozen"
   },
   "GB2200002CC": {
    "chno": "302",
@@ -1196,12 +1178,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "GreatCommissionTV.ke@SD": {
-   "chno": "1179",
-   "name": "Great Commission TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "HardKnocksFightingChampionship.pl@SD": {
    "chno": "3935",
    "name": "Hard Knocks Fighting Championship",
@@ -1225,18 +1201,6 @@
    "name": "KNXV-TV 61.1",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "KRCTV.ug@SD": {
-   "chno": "1278",
-   "name": "KRC TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "KTV2.kw@SD": {
-   "chno": "1182",
-   "name": "KTV 2",
-   "runs": 1,
-   "why": "variant HTTPError"
   },
   "KaloopyTV.us@SD": {
    "chno": "872",
@@ -1262,17 +1226,17 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "LCP.fr@SD": {
+   "chno": "38",
+   "name": "LCP",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
   "LaVozdeJesusHD.do@HD": {
    "chno": "1209",
    "name": "La Voz de Jesus HD",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "LexTV.us@SD": {
-   "chno": "527",
-   "name": "Lex TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
@@ -1291,6 +1255,12 @@
    "name": "Living Faith TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "LollywoodHDTV.cd@SD": {
+   "chno": "1080",
+   "name": "Lollywood HD TV",
+   "runs": 1,
+   "why": "not a playlist"
   },
   "MBCLoud.sa@SD": {
    "chno": "1231",
@@ -1315,6 +1285,12 @@
    "name": "Miracle TV+",
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "MixHollywood.eg@SD": {
+   "chno": "239",
+   "name": "Mix Hollywood",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "MohammedAbdo.sa@SD": {
    "chno": "1235",
@@ -1341,9 +1317,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MyCinemaEurope.ch@SD": {
-   "chno": "1116",
+   "chno": "1118",
    "name": "My Cinema Europe",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MyZenTV.fr@SD": {
@@ -1424,23 +1400,29 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "NidaeAlIslamRadio.sa@SD": {
-   "chno": "225",
-   "name": "Nidae AlIslam Radio",
-   "runs": 2,
+  "Newsmax2.us@KPVMLD": {
+   "chno": "535",
+   "name": "Newsmax 2 KPVM-LD",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "NidaeAlIslamRadio.sa@SD": {
+   "chno": "226",
+   "name": "Nidae AlIslam Radio",
+   "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "NorCastWeather.us@HD": {
+   "chno": "539",
+   "name": "NorCast Weather",
+   "runs": 1,
+   "why": "variant HTTP 200"
   },
   "PanafricanMediaTV.cm@SD": {
    "chno": "1132",
    "name": "Panafrican Media TV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "PraiseTV.pk@SD": {
-   "chno": "1202",
-   "name": "Praise TV",
-   "runs": 1,
-   "why": "variant HTTPError"
   },
   "QVCStyleUK.uk": {
    "chno": "1697",
@@ -1453,6 +1435,12 @@
    "name": "QVC UK Ⓢ",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "RaajjeTV.mv@SD": {
+   "chno": "1190",
+   "name": "Raajje TV",
+   "runs": 1,
+   "why": "variant HTTPError"
   },
   "RadioTeleGinen.ht@SD": {
    "chno": "1091",
@@ -1526,12 +1514,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 503: Backend unavailable, connection timeout"
   },
-  "RiddimHopeTV.tt@SD": {
-   "chno": "1272",
-   "name": "Riddim & Hope TV",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "SCorbyTV.us@HD": {
    "chno": "2093",
    "name": "S Corby TV",
@@ -1580,12 +1562,6 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
   },
-  "T18.fr@HD": {
-   "chno": "172",
-   "name": "T18",
-   "runs": 1,
-   "why": "variant HTTPError"
-  },
   "TCT.us@SD": {
    "chno": "1011",
    "name": "TCT",
@@ -1599,9 +1575,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TR24Television.cm@SD": {
-   "chno": "1073",
+   "chno": "1075",
    "name": "TR24 Television",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TSTV.us@SD": {
@@ -1802,16 +1778,16 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "VAMTV.cw@SD": {
+   "chno": "1142",
+   "name": "VAM TV",
+   "runs": 1,
+   "why": "not a playlist"
+  },
   "WantedDeadorAlive.us@SD": {
    "chno": "673",
    "name": "Wanted: Dead or Alive",
    "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "WeHoTV.us@SD": {
-   "chno": "1011",
-   "name": "WeHoTV",
-   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "XITEHits.nl@Germany": {
@@ -1851,5 +1827,5 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "last_run": "2026-12-07T02:37:49"
+ "last_run": "2026-12-07T14:37:22"
 }
