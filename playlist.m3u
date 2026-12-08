@@ -2559,7 +2559,9 @@ https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8
 https://cdn1.logichost.in/ajmantv/live/playlist.m3u8
 #EXTINF:-1 tvg-chno="1279" tvg-id="VietnamToday.vn@HD" tvg-logo="https://i.imgur.com/xW9rY7s.png" group-title="Other countries",Vietnam Today
 https://amagi-live.ondemandkorea.com/amgplt0456.m3u8
-#EXTINF:-1 tvg-chno="1280" tvg-id="TV3.gh@SD" tvg-logo="https://i.imgur.com/8t967Hq.png" group-title="Other countries",TV3 (Ghana)
-https://ma-tv.oaatiq.workers.dev/h/tv3-ghana.m3u8
-#EXTINF:-1 tvg-chno="1281" tvg-id="NationalGeographicWild.tr@SD" tvg-logo="https://i.imgur.com/fNA00VF.png" group-title="Other countries",Nat Geo Wild
+#EXTINF:-1 tvg-chno="1280" tvg-id="NationalGeographicWild.tr@SD" tvg-logo="https://i.imgur.com/fNA00VF.png" group-title="Other countries",Nat Geo Wild
 https://saran-live.ercdn.net/natgeowild/index.m3u8
+#EXTINF:-1 tvg-chno="1281" tvg-id="TV3.gh@SD" tvg-logo="https://i.imgur.com/8t967Hq.png" group-title="Other countries",TV3 (Ghana)
+https://ma-tv.oaatiq.workers.dev/h/tv3-ghana.m3u8
+#EXTINF:-1 tvg-chno="1282" tvg-id="NationalGeographicWild.ro@SD" tvg-logo="https://i.imgur.com/fNA00VF.png" group-title="Other countries",Nat Geo Wild
+https://flash1.bogulus1.cfd/wild/usergenr9qsi5gt.m3u8
