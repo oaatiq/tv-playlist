@@ -66,6 +66,12 @@
    "since": "2026-10-20",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "AfrikInfoTV.gn@SD": {
+   "chno": "1081",
+   "name": "Afrik Info TV",
+   "since": "2026-12-09",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AfroMagicChannel.ci@SD": {
    "chno": "3796",
    "name": "Afro Magic Channel",
@@ -528,12 +534,6 @@
    "since": "2026-12-08",
    "why": "variant HTTPError"
   },
-  "RadioTeleGinen.ht@SD": {
-   "chno": "1091",
-   "name": "Radio Tele Ginen",
-   "since": "2026-12-05",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "RadioTelePuissance.us@SD": {
    "chno": "1131",
    "name": "Radio Tele Puissance",
@@ -962,12 +962,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "ABC.us@WWAY": {
-   "chno": "923",
-   "name": "ABC WWAY",
-   "runs": 1,
-   "why": "variant HTTPError"
-  },
   "ADOTV.bj@SD": {
    "chno": "3759",
    "name": "ADO TV",
@@ -987,15 +981,21 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AfrikInfoTV.gn@SD": {
-   "chno": "1083",
+   "chno": "1081",
    "name": "Afrik Info TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AfroMagicChannel.ci@SD": {
    "chno": "3796",
    "name": "Afro Magic Channel",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "AfrocultureTV.ci@SD": {
+   "chno": "1094",
+   "name": "Afroculture TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlGhadTV.eg@SD": {
@@ -1070,6 +1070,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "ChampionTV.ci@SD": {
+   "chno": "1092",
+   "name": "Champion TV",
+   "runs": 1,
+   "why": "not a playlist"
+  },
   "CloudflareTV.us@SD": {
    "chno": "801",
    "name": "Cloudflare TV",
@@ -1093,6 +1099,12 @@
    "name": "DellaTV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "Diaspora24.sn@SD": {
+   "chno": "1105",
+   "name": "Diaspora 24",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
@@ -1124,12 +1136,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1030",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1143,9 +1149,9 @@
    "why": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "Evtele.cg@SD": {
-   "chno": "1103",
+   "chno": "1102",
    "name": "Ev-tele",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1214,11 +1220,11 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "GreatCommissionTV.ke@SD": {
-   "chno": "1175",
-   "name": "Great Commission TV",
+  "HSN.us@West": {
+   "chno": "850",
+   "name": "HSN West",
    "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
+   "why": "frozen"
   },
   "HardKnocksFightingChampionship.pl@SD": {
    "chno": "3935",
@@ -1226,22 +1232,22 @@
    "runs": 3,
    "why": "frozen"
   },
-  "HillsboroughTV.us@SD": {
-   "chno": "523",
-   "name": "Hillsborough TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "HypeVisualRadio.nl@SD": {
    "chno": "1206",
    "name": "Hype Visual Radio",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "IsaacTV.pk@SD": {
-   "chno": "1195",
-   "name": "Isaac TV",
+  "InooroTV.ke@SD": {
+   "chno": "1175",
+   "name": "Inooro TV",
    "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "IsaacTV.pk@SD": {
+   "chno": "1194",
+   "name": "Isaac TV",
+   "runs": 2,
    "why": "variant HTTPError"
   },
   "JohnnyCarsonTV.us@SD": {
@@ -1254,12 +1260,6 @@
    "chno": "982",
    "name": "KNXV-TV 61.1",
    "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "KRCTV.ug@SD": {
-   "chno": "1274",
-   "name": "KRC TV",
-   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KaloopyTV.us@SD": {
@@ -1285,6 +1285,12 @@
    "name": "LBFD RTV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "LCP.fr@SD": {
+   "chno": "39",
+   "name": "LCP",
+   "runs": 1,
+   "why": "frozen"
   },
   "LaVozdeJesusHD.do@HD": {
    "chno": "1209",
@@ -1437,9 +1443,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "NationalGeographic.ro@SD": {
-   "chno": "257",
+   "chno": "258",
    "name": "National Geographic",
-   "runs": 1,
+   "runs": 2,
    "why": "not a playlist"
   },
   "NationalGeographicAbuDhabi.ae@SD": {
@@ -1449,9 +1455,9 @@
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
   },
   "NationalGeographicWild.ro@SD": {
-   "chno": "1282",
+   "chno": "1281",
    "name": "Nat Geo Wild",
-   "runs": 1,
+   "runs": 2,
    "why": "not a playlist"
   },
   "NationalGeographicWild.tr@SD": {
@@ -1514,12 +1520,6 @@
    "runs": 3,
    "why": "variant HTTPError"
   },
-  "RadioTeleGinen.ht@SD": {
-   "chno": "1091",
-   "name": "Radio Tele Ginen",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "RadioTelePuissance.us@SD": {
    "chno": "1131",
    "name": "Radio Tele Puissance",
@@ -1578,6 +1578,12 @@
    "chno": "1239",
    "name": "Rashid AlMajed",
    "runs": 3,
+   "why": "variant HTTPError"
+  },
+  "RedBullTV.at@SD": {
+   "chno": "1044",
+   "name": "Red Bull TV SD",
+   "runs": 1,
    "why": "variant HTTPError"
   },
   "RefletTV.ci@SD": {
@@ -1640,6 +1646,12 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
   },
+  "TBNArmenia.us@SD": {
+   "chno": "1000",
+   "name": "TBN Armenia",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "TCT.us@SD": {
    "chno": "1011",
    "name": "TCT",
@@ -1663,6 +1675,12 @@
    "name": "TSTV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "TV1.rw@SD": {
+   "chno": "1221",
+   "name": "TV1 (Rwanda)",
+   "runs": 1,
+   "why": "frozen"
   },
   "TalkinLiveClassicsTV.us@SD": {
    "chno": "654",
@@ -1899,5 +1917,5 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "last_run": "2026-12-09T02:37:20"
+ "last_run": "2026-12-09T14:37:38"
 }
