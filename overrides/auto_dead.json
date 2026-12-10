@@ -78,6 +78,12 @@
    "since": "2026-10-13",
    "why": "frozen"
   },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "since": "2026-12-10",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlMasriyah.eg@SD": {
    "chno": "226",
    "name": "Al Masriyah",
@@ -275,6 +281,12 @@
    "name": "Gordon Ramsay's Hell's Kitchen",
    "since": "2026-11-20",
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "HSN.us@West": {
+   "chno": "850",
+   "name": "HSN West",
+   "since": "2026-12-10",
+   "why": "frozen"
   },
   "HardKnocksFightingChampionship.pl@SD": {
    "chno": "3935",
@@ -534,12 +546,6 @@
    "since": "2026-10-27",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "RaajjeTV.mv@SD": {
-   "chno": "1188",
-   "name": "Raajje TV",
-   "since": "2026-12-08",
-   "why": "variant HTTPError"
-  },
   "RadioTelePuissance.us@SD": {
    "chno": "1131",
    "name": "Radio Tele Puissance",
@@ -598,6 +604,12 @@
    "chno": "1239",
    "name": "Rashid AlMajed",
    "since": "2026-10-13",
+   "why": "variant HTTPError"
+  },
+  "RedBullTV.at@SD": {
+   "chno": "1044",
+   "name": "Red Bull TV SD",
+   "since": "2026-12-10",
    "why": "variant HTTPError"
   },
   "RefletTV.ci@SD": {
@@ -659,6 +671,12 @@
    "name": "Stryk TV",
    "since": "2026-12-04",
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
+  },
+  "TBNArmenia.us@SD": {
+   "chno": "1000",
+   "name": "TBN Armenia",
+   "since": "2026-12-10",
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TCT.us@SD": {
    "chno": "1011",
@@ -929,7 +947,7 @@
   "ABC.us@KEROTV": {
    "chno": "915",
    "name": "ABC KERO-TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "ABC.us@KGTV": {
@@ -1007,7 +1025,7 @@
   "AlMaghribia.ma": {
    "chno": "18",
    "name": "Al Maghribia HD (backup)",
-   "runs": 2,
+   "runs": 4,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
@@ -1064,6 +1082,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "CNews.fr@SD": {
+   "chno": "34",
+   "name": "CNews",
+   "runs": 1,
+   "why": "frozen"
+  },
   "CapeTownTV.za@SD": {
    "chno": "1259",
    "name": "Cape Town TV",
@@ -1100,6 +1124,12 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
+  "DeluxeDance.de@SD": {
+   "chno": "1148",
+   "name": "Deluxe Dance",
+   "runs": 1,
+   "why": "frozen"
+  },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
    "name": "Documentary+ International",
@@ -1130,12 +1160,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1028",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1147,6 +1171,12 @@
    "name": "Estrella TV WMBC-TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "FORTTV.ug@SD": {
+   "chno": "1272",
+   "name": "FORT TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
    "chno": "1072",
@@ -1214,16 +1244,10 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "GreatCommissionTV.ke@SD": {
-   "chno": "1174",
-   "name": "Great Commission TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "HSN.us@West": {
    "chno": "850",
    "name": "HSN West",
-   "runs": 2,
+   "runs": 3,
    "why": "frozen"
   },
   "HardKnocksFightingChampionship.pl@SD": {
@@ -1237,12 +1261,6 @@
    "name": "Hype Visual Radio",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "InooroTV.ke@SD": {
-   "chno": "1175",
-   "name": "Inooro TV",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "IsaacTV.pk@SD": {
    "chno": "1194",
@@ -1286,6 +1304,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "LCP.fr@SD": {
+   "chno": "39",
+   "name": "LCP",
+   "runs": 1,
+   "why": "frozen"
+  },
   "LaVozdeJesusHD.do@HD": {
    "chno": "1209",
    "name": "La Voz de Jesus HD",
@@ -1321,6 +1345,18 @@
    "name": "MNT WWOR-TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "MaanTV.ps@SD": {
+   "chno": "1197",
+   "name": "Ma'an TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "MahaasinTV.tz@SD": {
+   "chno": "1249",
+   "name": "Mahaasin TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "MasterChefsAcademyTV.uk@HD": {
    "chno": "1129",
@@ -1478,6 +1514,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "NorCastWeather.us@HD": {
+   "chno": "537",
+   "name": "NorCast Weather",
+   "runs": 1,
+   "why": "not a playlist"
+  },
   "OANPlus.us@KPVMLD": {
    "chno": "540",
    "name": "OAN Plus KPVM-LD",
@@ -1489,12 +1531,6 @@
    "name": "Panafrican Media TV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "PascoTV.us@SD": {
-   "chno": "542",
-   "name": "Pasco TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "QVCStyleUK.uk": {
    "chno": "1697",
@@ -1508,16 +1544,10 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "RaajjeTV.mv@SD": {
-   "chno": "1188",
-   "name": "Raajje TV",
-   "runs": 3,
-   "why": "variant HTTPError"
-  },
   "RadioTeleGinen.ht@SD": {
-   "chno": "1086",
+   "chno": "1087",
    "name": "Radio Tele Ginen",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTelePuissance.us@SD": {
@@ -1583,7 +1613,7 @@
   "RedBullTV.at@SD": {
    "chno": "1044",
    "name": "Red Bull TV SD",
-   "runs": 2,
+   "runs": 3,
    "why": "variant HTTPError"
   },
   "RefletTV.ci@SD": {
@@ -1591,12 +1621,6 @@
    "name": "Reflet TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 503: Backend unavailable, connection timeout"
-  },
-  "SBNTV.us@SD": {
-   "chno": "908",
-   "name": "SBN TV",
-   "runs": 1,
-   "why": "frozen"
   },
   "SCorbyTV.us@HD": {
    "chno": "2093",
@@ -1655,7 +1679,7 @@
   "TBNArmenia.us@SD": {
    "chno": "1000",
    "name": "TBN Armenia",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TCT.us@SD": {
@@ -1917,5 +1941,5 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "last_run": "2026-12-10T02:37:20"
+ "last_run": "2026-12-10T14:40:46"
 }
