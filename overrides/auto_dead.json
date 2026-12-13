@@ -144,9 +144,21 @@
    "since": "2026-12-02",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "ChandelTV.tg@SD": {
-   "chno": "1107",
-   "name": "Chandel TV",
+  "CityTVCarlsbad.us@SD": {
+   "chno": "929",
+   "name": "City TV Carlsbad",
+   "since": "2026-12-13",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "CityTVChannel341.us@SD": {
+   "chno": "505",
+   "name": "City TV Channel 3/41",
+   "since": "2026-12-13",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "CityofFortPierce.us@SD": {
+   "chno": "503",
+   "name": "City of Fort Pierce",
    "since": "2026-12-13",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
@@ -160,6 +172,12 @@
    "chno": "706",
    "name": "Cold Case Files",
    "since": "2026-12-04",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "CypressChannel36.us@SD": {
+   "chno": "507",
+   "name": "Cypress Channel 36",
+   "since": "2026-12-13",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "D3TV.ml@SD": {
@@ -270,6 +288,12 @@
    "since": "2026-11-10",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
+  "Glendale11AZ.us@SD": {
+   "chno": "517",
+   "name": "Glendale 11 AZ",
+   "since": "2026-12-13",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "GodStandsKidsClubTV.pk@English": {
    "chno": "1221",
    "name": "God Stands Kids Club TV",
@@ -354,6 +378,12 @@
    "since": "2026-11-10",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
+  "LauraDaveMediaTV.cm@SD": {
+   "chno": "1064",
+   "name": "Laura Dave Media TV",
+   "since": "2026-12-13",
+   "why": "URLError: <urlopen error timed out>"
+  },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
    "name": "Little Guyana TV",
@@ -378,11 +408,23 @@
    "since": "2026-12-05",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "MBTV.us@SD": {
+   "chno": "525",
+   "name": "MBTV",
+   "since": "2026-12-13",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "MNT.us@WWORTV": {
    "chno": "1002",
    "name": "MNT WWOR-TV",
    "since": "2026-11-09",
    "why": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "MartinCountyTV.us@SD": {
+   "chno": "524",
+   "name": "Martin County TV",
+   "since": "2026-12-13",
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "MasterChefsAcademyTV.uk@HD": {
    "chno": "1129",
@@ -528,11 +570,11 @@
    "since": "2026-12-13",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "NidaeAlIslamRadio.sa@SD": {
-   "chno": "226",
-   "name": "Nidae AlIslam Radio",
-   "since": "2026-12-07",
-   "why": "HTTPError: HTTP Error 404: Not Found"
+  "NorCastWeather.us@HD": {
+   "chno": "532",
+   "name": "NorCast Weather",
+   "since": "2026-12-13",
+   "why": "variant HTTP 200"
   },
   "OANPlus.us@KPVMLD": {
    "chno": "540",
@@ -540,11 +582,23 @@
    "since": "2026-12-09",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "POPWorldTV.es@SD": {
+   "chno": "1239",
+   "name": "POP World TV",
+   "since": "2026-12-13",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "PanafricanMediaTV.cm@SD": {
    "chno": "1132",
    "name": "Panafrican Media TV",
    "since": "2026-11-10",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "PascoTV.us@SD": {
+   "chno": "537",
+   "name": "Pasco TV",
+   "since": "2026-12-13",
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "QVCStyleUK.uk": {
    "chno": "1697",
@@ -956,6 +1010,12 @@
   }
  },
  "failing": {
+  "20MinutesTV.fr@SD": {
+   "chno": "187",
+   "name": "20 Minutes TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "ABC.us@KEROTV": {
    "chno": "912",
    "name": "ABC KERO-TV",
@@ -1088,16 +1148,10 @@
    "runs": 3,
    "why": "frozen"
   },
-  "CCTV.us@SD": {
-   "chno": "974",
-   "name": "CC-TV",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "Canaf54TV.uk@SD": {
-   "chno": "471",
+   "chno": "472",
    "name": "Canaf54 TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CanalPlus.fr": {
@@ -1112,28 +1166,22 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "ChandelTV.tg@SD": {
-   "chno": "1107",
-   "name": "Chandel TV",
+  "CityTVCarlsbad.us@SD": {
+   "chno": "929",
+   "name": "City TV Carlsbad",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "CityTVCarlsbad.us@SD": {
-   "chno": "928",
-   "name": "City TV Carlsbad",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "CityTVChannel341.us@SD": {
-   "chno": "504",
+   "chno": "505",
    "name": "City TV Channel 3/41",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CityofFortPierce.us@SD": {
-   "chno": "502",
+   "chno": "503",
    "name": "City of Fort Pierce",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CloudflareTV.us@SD": {
@@ -1149,9 +1197,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CypressChannel36.us@SD": {
-   "chno": "506",
+   "chno": "507",
    "name": "Cypress Channel 36",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "D3TV.ml@SD": {
@@ -1165,6 +1213,12 @@
    "name": "DellaTV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "DeluxeDance.de@SD": {
+   "chno": "1137",
+   "name": "Deluxe Dance",
+   "runs": 1,
+   "why": "frozen"
   },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
@@ -1196,12 +1250,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1020",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1217,7 +1265,7 @@
   "Evtele.cg@SD": {
    "chno": "1093",
    "name": "Ev-tele",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1262,6 +1310,12 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
   },
+  "GMSTV.sn@SD": {
+   "chno": "1097",
+   "name": "GMS TV (Senegal)",
+   "runs": 1,
+   "why": "URLError: <urlopen error _ssl.c:1018: The handshake operation timed ou"
+  },
   "GODTV.uk@SD": {
    "chno": "460",
    "name": "GOD TV",
@@ -1275,9 +1329,9 @@
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   "Glendale11AZ.us@SD": {
-   "chno": "516",
+   "chno": "517",
    "name": "Glendale 11 AZ",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "GodStandsKidsClubTV.pk@English": {
@@ -1309,6 +1363,12 @@
    "name": "Great Commission TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "HSN.us@West": {
+   "chno": "844",
+   "name": "HSN West",
+   "runs": 1,
+   "why": "frozen"
   },
   "HardKnocksFightingChampionship.pl@SD": {
    "chno": "3935",
@@ -1367,8 +1427,14 @@
   "LauraDaveMediaTV.cm@SD": {
    "chno": "1064",
    "name": "Laura Dave Media TV",
-   "runs": 2,
-   "why": "frozen"
+   "runs": 3,
+   "why": "URLError: <urlopen error timed out>"
+  },
+  "LeNouveauManagerTV.bj@SD": {
+   "chno": "1058",
+   "name": "Le Nouveau Manager TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
@@ -1395,9 +1461,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MBTV.us@SD": {
-   "chno": "524",
+   "chno": "525",
    "name": "MBTV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "MNT.us@WWORTV": {
@@ -1406,16 +1472,10 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
   },
-  "MTV.de@SD": {
-   "chno": "1139",
-   "name": "MTV (Germany)",
-   "runs": 1,
-   "why": "frozen"
-  },
   "MartinCountyTV.us@SD": {
-   "chno": "523",
+   "chno": "524",
    "name": "Martin County TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "MasterChefsAcademyTV.uk@HD": {
@@ -1508,12 +1568,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "NMBTV.us@SD": {
-   "chno": "531",
-   "name": "NMBTV",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "NWEconomie.tg@SD": {
    "chno": "3823",
    "name": "NW Economie",
@@ -1580,16 +1634,10 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "NidaeAlIslamRadio.sa@SD": {
-   "chno": "226",
-   "name": "Nidae AlIslam Radio",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "NorCastWeather.us@HD": {
    "chno": "532",
    "name": "NorCast Weather",
-   "runs": 2,
+   "runs": 3,
    "why": "variant HTTP 200"
   },
   "OANPlus.us@KPVMLD": {
@@ -1601,13 +1649,7 @@
   "POPWorldTV.es@SD": {
    "chno": "1239",
    "name": "POP World TV",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "PSLTV.us@SD": {
-   "chno": "542",
-   "name": "PSL TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "PanafricanMediaTV.cm@SD": {
@@ -1619,7 +1661,7 @@
   "PascoTV.us@SD": {
    "chno": "537",
    "name": "Pasco TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "QVCStyleUK.uk": {
@@ -1632,12 +1674,6 @@
    "chno": "1698",
    "name": "QVC UK Ⓢ",
    "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "RadaTV.ua@SD": {
-   "chno": "1269",
-   "name": "Rada TV",
-   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTeleGinen.ht@SD": {
@@ -1765,6 +1801,12 @@
    "name": "Stryk TV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
+  },
+  "TBNArmenia.us@SD": {
+   "chno": "993",
+   "name": "TBN Armenia",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TCT.us@SD": {
    "chno": "1011",
@@ -1994,12 +2036,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "WWONTVChannel48.us@SD": {
-   "chno": "655",
-   "name": "WWON-TV Channel 48",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "WantedDeadorAlive.us@SD": {
    "chno": "673",
    "name": "Wanted: Dead or Alive",
@@ -2031,9 +2067,9 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "ZNSTV.bs@SD": {
-   "chno": "1120",
+   "chno": "1119",
    "name": "ZNS-TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "ZeeOne.uk@UK": {
@@ -2049,5 +2085,5 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "last_run": "2026-12-13T02:37:08"
+ "last_run": "2026-12-13T14:37:21"
 }
