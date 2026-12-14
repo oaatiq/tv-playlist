@@ -9,7 +9,8 @@
 // service turns away anything that does not.
 //
 // Télé Maroc's Cloudflare Stream URL is signed (JWT in the path, ~12 h). /telemaroc.m3u8
-// resolves it from telemaroc.tv the same way the Catch-up TV & More add-on does and redirects.
+// resolves it from telemaroc.tv the same way the Catch-up TV & More add-on does and returns
+// an edge-cached 302 redirect (bounded by JWT exp - 1 h, capped at 1 h).
 //
 // Aloula (Saudi Broadcasting Authority, aloula.sba.sa) signs its master playlist with an
 // Akamai token that lives about 12 seconds. /aloula/<slug>.m3u8 asks the site's own player
@@ -152,10 +153,14 @@ const PROXY = {
   },
 };
 
-// Channels with more than one place to get them. /f/<slug>.m3u8 probes these in order and
-// redirects to the first that answers with a playlist, so a provider rotating a hostname
-// does not take the channel off air and the viewer sees nothing happen. A redirect, not a
-// proxy: the video never touches this Worker.
+// Channels with more than one place to get them. /f/<slug>.m3u8 probes all sources in
+// parallel (2 s timeout) and picks the first healthy one in preference order, so a provider
+// rotating a hostname does not take the channel off air and the viewer sees nothing happen.
+// For medi1-* (EasyBroadcast masters with static relative variant paths and no session
+// tokens), a winning master playlist is rewritten to absolute CDN URLs, ordered highest
+// BANDWIDTH first, and served directly with edge caching; video still goes straight from the
+// CDN to the box. For chada (whose master carries a Wowza session filename chunklist_w...),
+// or if a medi1-* source returns a non-master media playlist, it returns a cached 302.
 //
 // These are the Moroccan channels that were pinned to a single CDN URL, which is how
 // Canal+ Sport, Golf + and TMC died unnoticed on 2026-10-12. Second sources checked the
@@ -180,6 +185,9 @@ const FAILOVER = {
     'https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist_dvr.m3u8',
   ],
 };
+const FAILOVER_INLINE = new Set(['medi1-maghreb', 'medi1-arabic', 'medi1-afrique']);
+const FAILOVER_PROBE_MS = 2000;
+const TELEMAROC_TIMEOUT_MS = 8000;
 
 // slug -> channel id on aloula.faulio.com (GET /api/v1/channels lists them; `url` is the
 // slug in https://aloula.sba.sa/en/live/<slug>). The other Aloula TV channels in the
@@ -194,7 +202,16 @@ const tokens = new Map(); // event -> { token, expires, tokenPath, until }
 const events = new Map(); // slug -> event, overrides SNRT after an API refresh
 let teleMaroc = null;     // { url, until }
 
+// Workers Cache ([cache] enabled = true) applies RFC 9111 heuristic freshness when
+// Cache-Control is omitted, so every non-cacheable route and error response sends no-store.
+const NO_STORE = { 'cache-control': 'no-store' };
 const HLS = { 'content-type': 'application/vnd.apple.mpegurl', 'cache-control': 'no-store' };
+const HLS_CACHE = 'public, max-age=300, stale-while-revalidate=600';
+const HLS_CACHED = { 'content-type': 'application/vnd.apple.mpegurl', 'cache-control': HLS_CACHE };
+const redirect = (location, cacheControl = 'no-store') => new Response(null, {
+  status: 302,
+  headers: { location, 'cache-control': cacheControl },
+});
 const middle = (event) => event.split('_').slice(1, -1).join('_'); // 73_arryadia-tnt_zcmwjdc -> arryadia-tnt
 
 // The replies the player's token manager reads: a query string (what the service sends today)
@@ -297,12 +314,15 @@ async function snrt(slug, variant) {
   if (!res.usable) {
     // The CDN refuses some Cloudflare egress outright, so no number of retries from this
     // colo will get the master. The player's own network is not blocked, so hand it a
-    // master it can follow by itself: the standard ladder, pointing straight at the CDN
-    // with the token attached. Costs the live token refresh - the URLs stop working when
-    // the token expires, about an hour - so it is a fallback, never the normal path.
+    // master it can follow by itself: the standard ladder pointing back to /snrt/<slug>/v/,
+    // which redirects to the CDN with a fresh token on every reload. Always no-store so a
+    // blocked Cloudflare colo never poisons edge/tiered cache with the fallback master.
     if (!variant) return new Response(await fallbackMaster(slug), { headers: HLS });
     const why = res.text.trim().slice(0, 200);
-    return new Response('upstream ' + res.status + (why ? ': ' + why : '') + '\n', { status: 502 });
+    return new Response('upstream ' + res.status + (why ? ': ' + why : '') + '\n', {
+      status: 502,
+      headers: NO_STORE,
+    });
   }
 
   const base = CDN + event + '/' + path;
@@ -311,7 +331,9 @@ async function snrt(slug, variant) {
     // master: variant -> this Worker (relative to /snrt/<slug>.m3u8); media: segment -> CDN
     return variant ? new URL(line.trim(), base).href : slug + '/' + line.trim();
   });
-  return new Response(lines.join('\n'), { headers: HLS });
+  // Normal master contains only relative Worker paths and no token, so it can be cached at
+  // the edge; live media playlists (chunks.m3u8) stay no-store.
+  return new Response(lines.join('\n'), { headers: variant ? HLS : HLS_CACHED });
 }
 
 // The variants point back here rather than carrying a token of their own: a token pasted
@@ -330,38 +352,123 @@ async function fallbackMaster(slug) {
   return out.join('\n') + '\n';
 }
 
+const absUri = (u, base) => {
+  try { return new URL(u, base).href; } catch { return u; }
+};
+
+// Rewrite relative URIs (variant lines and URI="..." attributes such as #EXT-X-MEDIA)
+// against `base` and order #EXT-X-STREAM-INF blocks highest BANDWIDTH first.
+function rewriteMaster(text, base) {
+  const raw = text.split(/\r?\n/);
+  const header = [];
+  const variants = [];
+  const trailer = [];
+  let seenVariant = false;
+
+  const rewriteLine = (t) => (t.startsWith('#')
+    ? t.replace(/URI="([^"]+)"/g, (_m, u) => 'URI="' + absUri(u, base) + '"')
+    : absUri(t, base));
+
+  for (let i = 0; i < raw.length; i++) {
+    const t = raw[i].trim();
+    if (!t) continue;
+    if (t.startsWith('#EXT-X-STREAM-INF:')) {
+      seenVariant = true;
+      const m = t.match(/(?:^|[,:])BANDWIDTH=(\d+)/i);
+      const bandwidth = m ? Number(m[1]) : -1;
+      const block = [rewriteLine(t)];
+      while (i + 1 < raw.length) {
+        const next = raw[i + 1].trim();
+        if (!next) { i++; continue; }
+        if (next.startsWith('#EXT-X-STREAM-INF:')) break;
+        i++;
+        block.push(rewriteLine(next));
+        if (!next.startsWith('#')) break;
+      }
+      variants.push({ bandwidth, index: variants.length, lines: block });
+    } else if (!seenVariant || t.startsWith('#EXT-X-MEDIA:')) {
+      header.push(rewriteLine(t));
+    } else {
+      trailer.push(rewriteLine(t));
+    }
+  }
+
+  variants.sort((a, b) => b.bandwidth - a.bandwidth || a.index - b.index);
+  const out = [...header];
+  for (const v of variants) out.push(...v.lines);
+  out.push(...trailer);
+  return out.join('\n') + '\n';
+}
+
 async function failover(slug) {
   const sources = FAILOVER[slug];
-  for (const url of sources) {
+  let decided = false;
+  const controllers = sources.map(() => new AbortController());
+  const probes = sources.map(async (url, idx) => {
+    const timeout = AbortSignal.timeout(FAILOVER_PROBE_MS);
+    const signal = typeof AbortSignal.any === 'function'
+      ? AbortSignal.any([controllers[idx].signal, timeout])
+      : timeout;
     try {
-      const r = await fetch(url, { headers: { 'User-Agent': UA } });
-      if (r.ok && (await r.text()).slice(0, 200).includes('#EXTM3U')) {
-        return Response.redirect(url, 302);
+      const r = await fetch(url, { headers: { 'User-Agent': UA }, signal });
+      if (decided || !r.ok) {
+        await r.body?.cancel().catch(() => {});
+        return null;
       }
-    } catch { /* next */ }
+      const text = await r.text();
+      if (!text.slice(0, 200).includes('#EXTM3U')) return null;
+      return { url, base: r.url || url, text };
+    } catch {
+      return null;
+    }
+  });
+
+  for (let i = 0; i < probes.length; i++) {
+    const hit = await probes[i];
+    if (hit) {
+      decided = true;
+      for (let j = i + 1; j < controllers.length; j++) controllers[j].abort();
+      if (FAILOVER_INLINE.has(slug) && /^[ \t]*#EXT-X-STREAM-INF:/m.test(hit.text)) {
+        return new Response(rewriteMaster(hit.text, hit.base), { headers: HLS_CACHED });
+      }
+      return redirect(hit.url, HLS_CACHE);
+    }
   }
   // None of them answered *here*. That is not the same as none of them working: a CDN can
   // refuse this Worker and serve the box perfectly well (arryadia-tnt, 2026-10-12). So the
   // box gets the primary anyway and decides for itself.
-  return Response.redirect(sources[0], 302);
+  return redirect(sources[0], 'public, max-age=60, stale-while-revalidate=120');
 }
 
-async function teleMarocUrl() {
-  if (teleMaroc && teleMaroc.until > Date.now()) return teleMaroc.url;
+// Keep /telemaroc.m3u8 as a 302 rather than inlining Cloudflare Stream's inner master: its
+// variant URLs carry short-lived lps/rcu session parameters that must not be edge-cached.
+async function teleMarocInfo() {
+  if (teleMaroc && teleMaroc.until > Date.now()) return teleMaroc;
   const headers = { 'User-Agent': UA };
-  const html = await (await fetch('https://www.telemaroc.tv/liveTV', { headers })).text();
+  const page = await fetch('https://www.telemaroc.tv/liveTV', {
+    headers,
+    signal: AbortSignal.timeout(TELEMAROC_TIMEOUT_MS),
+  });
+  if (!page.ok) throw new Error('telemaroc.tv ' + page.status);
+  const html = await page.text();
   const m = html.match(/player\.restream\.io\/\?token=([0-9a-f]+)/);
   if (!m) throw new Error('telemaroc.tv: player not found');
-  const video = await (await fetch('https://player-backend.restream.io/public/videos/' + m[1], { headers })).json();
+  const api = await fetch('https://player-backend.restream.io/public/videos/' + m[1], {
+    headers,
+    signal: AbortSignal.timeout(TELEMAROC_TIMEOUT_MS),
+  });
+  if (!api.ok) throw new Error('restream ' + api.status);
+  const video = await api.json();
   const url = video.videoUrlHls || video.videoUrl;
   if (!url) throw new Error('restream: no video URL');
   let until = Date.now() + 3600e3;
   try { // refresh an hour before the signed URL's own expiry
     const jwt = new URL(url).pathname.split('/')[1].split('.')[1];
-    until = Math.max(until, JSON.parse(atob(jwt.replace(/-/g, '+').replace(/_/g, '/'))).exp * 1000 - 3600e3);
+    const exp = JSON.parse(atob(jwt.replace(/-/g, '+').replace(/_/g, '/'))).exp;
+    if (Number.isFinite(exp)) until = exp * 1000 - 3600e3;
   } catch { /* keep the 1 h default */ }
   teleMaroc = { url, until };
-  return url;
+  return teleMaroc;
 }
 
 // The player API returns .../playlist_dvr.m3u8?hdnts=exp=<now + 9..12 s>~acl=/<path>/*~hmac=...
@@ -409,10 +516,10 @@ function rewritePlaylist(text, base, slug) {
 
 async function headerProxy(slug, target) {
   const cfg = PROXY[slug];
-  if (!cfg) return new Response('not found\n', { status: 404 });
+  if (!cfg) return new Response('not found\n', { status: 404, headers: NO_STORE });
   let url;
-  try { url = new URL(target); } catch { return new Response('bad url\n', { status: 400 }); }
-  if (!cfg.hosts.includes(url.hostname)) return new Response('host not allowed\n', { status: 403 });
+  try { url = new URL(target); } catch { return new Response('bad url\n', { status: 400, headers: NO_STORE }); }
+  if (!cfg.hosts.includes(url.hostname)) return new Response('host not allowed\n', { status: 403, headers: NO_STORE });
 
   const headers = { 'User-Agent': cfg.ua || UA };
   if (cfg.ref) headers.Referer = cfg.ref;
@@ -420,7 +527,7 @@ async function headerProxy(slug, target) {
   for (let i = 0; i < 2 && r.status === 403; i++) r = await fetch(target, { headers, redirect: 'follow' });
   if (!r.ok) { // say what the host said, so a 502 here names its own cause
     const why = (await r.text().catch(() => '')).trim().replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').slice(0, 160);
-    return new Response('upstream ' + r.status + (why ? ': ' + why : '') + '\n', { status: 502 });
+    return new Response('upstream ' + r.status + (why ? ': ' + why : '') + '\n', { status: 502, headers: NO_STORE });
   }
 
   const type = r.headers.get('content-type') || '';
@@ -444,10 +551,19 @@ export default {
       m = pathname.match(/^\/snrt\/([a-z0-9-]+)\/v\/(\d+)p\.m3u8$/); // fallback variant
       if (m && SNRT[m[1]]) {
         const event = events.get(m[1]) || SNRT[m[1]];
-        return Response.redirect(withToken(CDN + event + '/corp/' + event + '_' + m[2]
-          + 'p/chunks.m3u8', await token(event)), 302);
+        return redirect(withToken(CDN + event + '/corp/' + event + '_' + m[2]
+          + 'p/chunks.m3u8', await token(event)));
       }
-      if (pathname === '/telemaroc.m3u8') return Response.redirect(await teleMarocUrl(), 302);
+      if (pathname === '/telemaroc.m3u8') {
+        const { url, until } = await teleMarocInfo();
+        const remaining = Math.floor((until - Date.now()) / 1000);
+        const maxAge = Math.max(60, Math.min(3600, remaining));
+        const swr = Math.max(0, Math.min(3600, remaining));
+        const cc = swr > 0
+          ? `public, max-age=${maxAge}, stale-while-revalidate=${swr}`
+          : `public, max-age=${maxAge}`;
+        return redirect(url, cc);
+      }
       m = pathname.match(/^\/aloula\/([a-z0-9-]+)\.m3u8$/);
       if (m && ALOULA[m[1]]) return await aloula(m[1]);
       m = pathname.match(/^\/f\/([a-z0-9-]+)\.m3u8$/);
@@ -457,7 +573,7 @@ export default {
       m = pathname.match(/^\/h\/([a-z0-9-]+)\/r$/);
       if (m && PROXY[m[1]]) {
         const u = new URL(request.url).searchParams.get('u');
-        if (!u) return new Response('missing u\n', { status: 400 });
+        if (!u) return new Response('missing u\n', { status: 400, headers: NO_STORE });
         return await headerProxy(m[1], u);
       }
       if (pathname === '/') {
@@ -465,11 +581,13 @@ export default {
           .concat(Object.keys(PROXY).map((s) => `/h/${s}.m3u8`))
           .concat(Object.keys(FAILOVER).map((s) => `/f/${s}.m3u8`))
           .concat(Object.keys(ALOULA).map((s) => `/aloula/${s}.m3u8`));
-        return new Response(list.join('\n') + '\n', { headers: { 'content-type': 'text/plain' } });
+        return new Response(list.join('\n') + '\n', {
+          headers: { 'content-type': 'text/plain', 'cache-control': 'no-store' },
+        });
       }
-      return new Response('not found\n', { status: 404 });
+      return new Response('not found\n', { status: 404, headers: NO_STORE });
     } catch (e) {
-      return new Response(String(e && e.message || e) + '\n', { status: 502 });
+      return new Response(String(e && e.message || e) + '\n', { status: 502, headers: NO_STORE });
     }
   },
 };
