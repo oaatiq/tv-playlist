@@ -132,6 +132,12 @@
    "since": "2026-11-13",
    "why": "frozen"
   },
+  "Canaf54TV.uk@SD": {
+   "chno": "473",
+   "name": "Canaf54 TV",
+   "since": "2026-12-14",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "CanalPlus.fr": {
    "chno": "181",
    "name": "Canal+",
@@ -233,6 +239,12 @@
    "name": "Estrella TV WMBC-TV",
    "since": "2026-11-09",
    "why": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "Evtele.cg@SD": {
+   "chno": "1084",
+   "name": "Ev-tele",
+   "since": "2026-12-14",
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
    "chno": "1072",
@@ -377,12 +389,6 @@
    "name": "La Voz de Jesus HD",
    "since": "2026-11-10",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "LauraDaveMediaTV.cm@SD": {
-   "chno": "1064",
-   "name": "Laura Dave Media TV",
-   "since": "2026-12-13",
-   "why": "URLError: <urlopen error timed out>"
   },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
@@ -996,6 +1002,12 @@
    "since": "2026-12-04",
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
+  "ZNSTV.bs@SD": {
+   "chno": "1111",
+   "name": "ZNS-TV",
+   "since": "2026-12-14",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "ZeeOne.uk@UK": {
    "chno": "347",
    "name": "Zee One",
@@ -1013,6 +1025,12 @@
   "20MinutesTV.fr@SD": {
    "chno": "187",
    "name": "20 Minutes TV",
+   "runs": 2,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "981PearlFM.sx@SD": {
+   "chno": "1215",
+   "name": "98.1 Pearl FM",
    "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
@@ -1088,6 +1106,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "runs": 2,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlMasriyah.eg@SD": {
    "chno": "226",
    "name": "Al Masriyah",
@@ -1149,9 +1173,9 @@
    "why": "frozen"
   },
   "Canaf54TV.uk@SD": {
-   "chno": "472",
+   "chno": "473",
    "name": "Canaf54 TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CanalPlus.fr": {
@@ -1164,6 +1188,12 @@
    "chno": "1189",
    "name": "Capuchin TV",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "ChandelTV.tg@SD": {
+   "chno": "1098",
+   "name": "Chandel TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CityTVCarlsbad.us@SD": {
@@ -1215,9 +1245,9 @@
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   "DeluxeDance.de@SD": {
-   "chno": "1137",
+   "chno": "1129",
    "name": "Deluxe Dance",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "DocumentaryPlus.us@International": {
@@ -1250,6 +1280,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "EbS.be@SD": {
+   "chno": "1012",
+   "name": "EbS",
+   "runs": 1,
+   "why": "frozen"
+  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1263,9 +1299,9 @@
    "why": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "Evtele.cg@SD": {
-   "chno": "1093",
+   "chno": "1084",
    "name": "Ev-tele",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1309,12 +1345,6 @@
    "name": "GFN Football",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
-  },
-  "GMSTV.sn@SD": {
-   "chno": "1097",
-   "name": "GMS TV (Senegal)",
-   "runs": 1,
-   "why": "URLError: <urlopen error _ssl.c:1018: The handshake operation timed ou"
   },
   "GODTV.uk@SD": {
    "chno": "460",
@@ -1365,9 +1395,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "HSN.us@West": {
-   "chno": "844",
+   "chno": "837",
    "name": "HSN West",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "HardKnocksFightingChampionship.pl@SD": {
@@ -1392,6 +1422,12 @@
    "chno": "982",
    "name": "KNXV-TV 61.1",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "KRCTV.ug@SD": {
+   "chno": "1259",
+   "name": "KRC TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KaloopyTV.us@SD": {
@@ -1424,16 +1460,10 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
-  "LauraDaveMediaTV.cm@SD": {
-   "chno": "1064",
-   "name": "Laura Dave Media TV",
-   "runs": 3,
-   "why": "URLError: <urlopen error timed out>"
-  },
   "LeNouveauManagerTV.bj@SD": {
-   "chno": "1058",
+   "chno": "1050",
    "name": "Le Nouveau Manager TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "LittleGuyanaTV.us@SD": {
@@ -1676,6 +1706,18 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "QatarTelevision.qa@SD": {
+   "chno": "263",
+   "name": "Qatar Television",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "QatarTelevision2.qa@SD": {
+   "chno": "264",
+   "name": "Qatar Television 2",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "RadioTeleGinen.ht@SD": {
    "chno": "1082",
    "name": "Radio Tele Ginen",
@@ -1803,9 +1845,9 @@
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
   },
   "TBNArmenia.us@SD": {
-   "chno": "993",
+   "chno": "985",
    "name": "TBN Armenia",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TCT.us@SD": {
@@ -2030,6 +2072,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "VAMTV.cw@SD": {
+   "chno": "1118",
+   "name": "VAM TV",
+   "runs": 1,
+   "why": "not a playlist"
+  },
   "VietnamToday.vn@HD": {
    "chno": "1277",
    "name": "Vietnam Today",
@@ -2067,9 +2115,9 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "ZNSTV.bs@SD": {
-   "chno": "1119",
+   "chno": "1111",
    "name": "ZNS-TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "ZeeOne.uk@UK": {
@@ -2085,5 +2133,5 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "last_run": "2026-12-13T14:37:21"
+ "last_run": "2026-12-14T02:36:51"
 }
