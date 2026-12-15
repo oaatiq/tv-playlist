@@ -78,12 +78,6 @@
    "since": "2026-10-13",
    "why": "frozen"
   },
-  "AlMaghribia.ma": {
-   "chno": "18",
-   "name": "Al Maghribia HD (backup)",
-   "since": "2026-12-14",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "AlMasriyah.eg@SD": {
    "chno": "226",
    "name": "Al Masriyah",
@@ -144,12 +138,6 @@
    "since": "2026-11-13",
    "why": "frozen"
   },
-  "CanalPlus.fr": {
-   "chno": "181",
-   "name": "Canal+",
-   "since": "2026-12-12",
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "CapuchinTV.ke@SD": {
    "chno": "1189",
    "name": "Capuchin TV",
@@ -179,12 +167,6 @@
    "name": "DellaTV",
    "since": "2026-11-10",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "DeluxeDance.de@SD": {
-   "chno": "1127",
-   "name": "Deluxe Dance",
-   "since": "2026-12-14",
-   "why": "frozen"
   },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
@@ -552,12 +534,6 @@
    "since": "2026-12-13",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "NorCastWeather.us@HD": {
-   "chno": "532",
-   "name": "NorCast Weather",
-   "since": "2026-12-13",
-   "why": "variant HTTP 200"
-  },
   "OANPlus.us@KPVMLD": {
    "chno": "540",
    "name": "OAN Plus KPVM-LD",
@@ -569,12 +545,6 @@
    "name": "Panafrican Media TV",
    "since": "2026-11-10",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "PascoTV.us@SD": {
-   "chno": "537",
-   "name": "Pasco TV",
-   "since": "2026-12-13",
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "QVCStyleUK.uk": {
    "chno": "1697",
@@ -972,12 +942,6 @@
    "since": "2026-12-04",
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
-  "ZNSTV.bs@SD": {
-   "chno": "1111",
-   "name": "ZNS-TV",
-   "since": "2026-12-14",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "ZeeOne.uk@UK": {
    "chno": "347",
    "name": "Zee One",
@@ -1052,12 +1016,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "AWEPlus.us@KPVMLD": {
-   "chno": "910",
-   "name": "AWE Plus KPVM-LD",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "AbdulmajeedAbdullah.sa@SD": {
    "chno": "1210",
    "name": "Abdulmajeed Abdullah",
@@ -1075,12 +1033,6 @@
    "name": "Al Ghad TV",
    "runs": 3,
    "why": "frozen"
-  },
-  "AlMaghribia.ma": {
-   "chno": "18",
-   "name": "Al Maghribia HD (backup)",
-   "runs": 4,
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
    "chno": "226",
@@ -1142,16 +1094,16 @@
    "runs": 3,
    "why": "frozen"
   },
-  "CanalPlus.fr": {
-   "chno": "181",
-   "name": "Canal+",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
   "CapuchinTV.ke@SD": {
    "chno": "1189",
    "name": "Capuchin TV",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "ChandelTV.tg@SD": {
+   "chno": "1101",
+   "name": "Chandel TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CloudflareTV.us@SD": {
@@ -1177,12 +1129,6 @@
    "name": "DellaTV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "DeluxeDance.de@SD": {
-   "chno": "1127",
-   "name": "Deluxe Dance",
-   "runs": 3,
-   "why": "frozen"
   },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
@@ -1212,6 +1158,12 @@
    "chno": "1144",
    "name": "ERi-TV 1",
    "runs": 3,
+   "why": "frozen"
+  },
+  "EbS.be@SD": {
+   "chno": "1015",
+   "name": "EbS",
+   "runs": 1,
    "why": "frozen"
   },
   "EbonyTVbyLionsgate.us@SD": {
@@ -1257,9 +1209,9 @@
    "why": "URLError: <urlopen error timed out>"
   },
   "FunVision.be@SD": {
-   "chno": "1044",
+   "chno": "1048",
    "name": "Fun Vision",
-   "runs": 1,
+   "runs": 2,
    "why": "variant HTTPError"
   },
   "GB200093HQ": {
@@ -1340,10 +1292,28 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "JeddahRadio.sa@SD": {
-   "chno": "219",
-   "name": "Jeddah Radio",
+  "IdentiteTeleCaraibes.mq@SD": {
+   "chno": "1084",
+   "name": "Identite Tele Caraibes",
    "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "ImpactNetwork.us@SD": {
+   "chno": "617",
+   "name": "Impact Network",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "IuniorTV.it@SD": {
+   "chno": "1146",
+   "name": "Iunior TV",
+   "runs": 1,
+   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "JeddahRadio.sa@SD": {
+   "chno": "216",
+   "name": "Jeddah Radio",
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "JohnnyCarsonTV.us@SD": {
@@ -1382,17 +1352,17 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "LCP.fr@SD": {
-   "chno": "39",
-   "name": "LCP",
-   "runs": 1,
-   "why": "frozen"
-  },
   "LaVozdeJesusHD.do@HD": {
    "chno": "1209",
    "name": "La Voz de Jesus HD",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "LauraDaveMediaTV.cm@SD": {
+   "chno": "1059",
+   "name": "Laura Dave Media TV",
+   "runs": 1,
+   "why": "frozen"
   },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
@@ -1423,12 +1393,6 @@
    "name": "MNT WWOR-TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
-  },
-  "MTV.de@SD": {
-   "chno": "1128",
-   "name": "MTV (Germany)",
-   "runs": 1,
-   "why": "frozen"
   },
   "MasterChefsAcademyTV.uk@HD": {
    "chno": "1129",
@@ -1580,23 +1544,11 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "Newsmax2.us@KPVMLD": {
-   "chno": "523",
-   "name": "Newsmax 2 KPVM-LD",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "Newsy.us@SD": {
    "chno": "530",
    "name": "Newsy",
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "NorCastWeather.us@HD": {
-   "chno": "532",
-   "name": "NorCast Weather",
-   "runs": 3,
-   "why": "variant HTTP 200"
   },
   "OANPlus.us@KPVMLD": {
    "chno": "540",
@@ -1610,11 +1562,17 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
-  "PascoTV.us@SD": {
-   "chno": "537",
-   "name": "Pasco TV",
-   "runs": 3,
+  "PayvandTV.us@SD": {
+   "chno": "534",
+   "name": "Payvand TV (United States)",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "PressTV.ir@SD": {
+   "chno": "1139",
+   "name": "Press TV",
+   "runs": 1,
+   "why": "variant HTTPError"
   },
   "QVCStyleUK.uk": {
    "chno": "1697",
@@ -1628,9 +1586,9 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "RadioFxNet.ro@HD": {
-   "chno": "1200",
-   "name": "Radio Fx Net",
+  "RHTGuadeloupe.gp@SD": {
+   "chno": "1064",
+   "name": "RHT Guadeloupe",
    "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
@@ -1736,6 +1694,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "SenewebTV.sn@SD": {
+   "chno": "1093",
+   "name": "Seneweb TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "SerieMax.ci@SD": {
    "chno": "1098",
    "name": "Serie Max",
@@ -1807,6 +1771,12 @@
    "name": "Tele Tchad",
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "TelevisionCaribbean.kn@SD": {
+   "chno": "1207",
+   "name": "Television Caribbean",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TerraMaterWILD.de@English": {
    "chno": "1648",
@@ -2019,21 +1989,15 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "XPTV2.es@SD": {
-   "chno": "1227",
+   "chno": "1230",
    "name": "XPTV2",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "XPTVUS.es@SD": {
-   "chno": "1228",
+   "chno": "1231",
    "name": "XPTV US",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "ZNSTV.bs@SD": {
-   "chno": "1111",
-   "name": "ZNS-TV",
-   "runs": 3,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "ZeeOne.uk@UK": {
@@ -2049,5 +2013,5 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "last_run": "2026-12-14T14:37:06"
+ "last_run": "2026-12-15T02:37:09"
 }
