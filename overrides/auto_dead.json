@@ -240,6 +240,12 @@
    "since": "2026-10-26",
    "why": "URLError: <urlopen error timed out>"
   },
+  "FunVision.be@SD": {
+   "chno": "1053",
+   "name": "Fun Vision",
+   "since": "2026-12-15",
+   "why": "variant HTTPError"
+  },
   "GB200093HQ": {
    "chno": "375",
    "name": "Series K Legacy",
@@ -316,6 +322,12 @@
    "chno": "1206",
    "name": "Hype Visual Radio",
    "since": "2026-12-04",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "JeddahRadio.sa@SD": {
+   "chno": "219",
+   "name": "Jeddah Radio",
+   "since": "2026-12-15",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "JohnnyCarsonTV.us@SD": {
@@ -1100,12 +1112,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "ChandelTV.tg@SD": {
-   "chno": "1101",
-   "name": "Chandel TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "CloudflareTV.us@SD": {
    "chno": "801",
    "name": "Cloudflare TV",
@@ -1129,6 +1135,12 @@
    "name": "DellaTV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "DiyaTV.us@SD": {
+   "chno": "978",
+   "name": "Diya TV",
+   "runs": 1,
+   "why": "URLError: <urlopen error timed out>"
   },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
@@ -1158,12 +1170,6 @@
    "chno": "1144",
    "name": "ERi-TV 1",
    "runs": 3,
-   "why": "frozen"
-  },
-  "EbS.be@SD": {
-   "chno": "1015",
-   "name": "EbS",
-   "runs": 1,
    "why": "frozen"
   },
   "EbonyTVbyLionsgate.us@SD": {
@@ -1196,6 +1202,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "ForYouTV.cm@SD": {
+   "chno": "1061",
+   "name": "For You TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "Fox.us@KCPQ": {
    "chno": "990",
    "name": "Fox (United States) KCPQ",
@@ -1209,9 +1221,9 @@
    "why": "URLError: <urlopen error timed out>"
   },
   "FunVision.be@SD": {
-   "chno": "1048",
+   "chno": "1053",
    "name": "Fun Vision",
-   "runs": 2,
+   "runs": 3,
    "why": "variant HTTPError"
   },
   "GB200093HQ": {
@@ -1292,28 +1304,22 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "IdentiteTeleCaraibes.mq@SD": {
-   "chno": "1084",
-   "name": "Identite Tele Caraibes",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "ImpactNetwork.us@SD": {
-   "chno": "617",
+   "chno": "622",
    "name": "Impact Network",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "IuniorTV.it@SD": {
-   "chno": "1146",
+   "chno": "1153",
    "name": "Iunior TV",
-   "runs": 1,
-   "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+   "runs": 2,
+   "why": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert"
   },
   "JeddahRadio.sa@SD": {
-   "chno": "216",
+   "chno": "219",
    "name": "Jeddah Radio",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "JohnnyCarsonTV.us@SD": {
@@ -1352,17 +1358,17 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "LCP.fr@SD": {
+   "chno": "39",
+   "name": "LCP",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
   "LaVozdeJesusHD.do@HD": {
    "chno": "1209",
    "name": "La Voz de Jesus HD",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "LauraDaveMediaTV.cm@SD": {
-   "chno": "1059",
-   "name": "Laura Dave Media TV",
-   "runs": 1,
-   "why": "frozen"
   },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
@@ -1550,6 +1556,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "NorCastWeather.us@HD": {
+   "chno": "533",
+   "name": "NorCast Weather",
+   "runs": 1,
+   "why": "variant HTTP 200"
+  },
   "OANPlus.us@KPVMLD": {
    "chno": "540",
    "name": "OAN Plus KPVM-LD",
@@ -1562,18 +1574,6 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
-  "PayvandTV.us@SD": {
-   "chno": "534",
-   "name": "Payvand TV (United States)",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "PressTV.ir@SD": {
-   "chno": "1139",
-   "name": "Press TV",
-   "runs": 1,
-   "why": "variant HTTPError"
-  },
   "QVCStyleUK.uk": {
    "chno": "1697",
    "name": "QVC Style Ⓢ",
@@ -1584,12 +1584,6 @@
    "chno": "1698",
    "name": "QVC UK Ⓢ",
    "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "RHTGuadeloupe.gp@SD": {
-   "chno": "1064",
-   "name": "RHT Guadeloupe",
-   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTeleGinen.ht@SD": {
@@ -1694,12 +1688,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "SenewebTV.sn@SD": {
-   "chno": "1093",
-   "name": "Seneweb TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "SerieMax.ci@SD": {
    "chno": "1098",
    "name": "Serie Max",
@@ -1771,12 +1759,6 @@
    "name": "Tele Tchad",
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "TelevisionCaribbean.kn@SD": {
-   "chno": "1207",
-   "name": "Television Caribbean",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TerraMaterWILD.de@English": {
    "chno": "1648",
@@ -1958,6 +1940,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "WVCULP.us@SD": {
+   "chno": "791",
+   "name": "WVCU-LP",
+   "runs": 1,
+   "why": "frozen"
+  },
   "WantedDeadorAlive.us@SD": {
    "chno": "673",
    "name": "Wanted: Dead or Alive",
@@ -1988,18 +1976,6 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
-  "XPTV2.es@SD": {
-   "chno": "1230",
-   "name": "XPTV2",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "XPTVUS.es@SD": {
-   "chno": "1231",
-   "name": "XPTV US",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "ZeeOne.uk@UK": {
    "chno": "347",
    "name": "Zee One",
@@ -2013,5 +1989,5 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "last_run": "2026-12-15T02:37:09"
+ "last_run": "2026-12-15T14:37:19"
 }
