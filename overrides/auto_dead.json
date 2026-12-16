@@ -324,6 +324,12 @@
    "since": "2026-12-04",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "ImpactNetwork.us@SD": {
+   "chno": "621",
+   "name": "Impact Network",
+   "since": "2026-12-16",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "JeddahRadio.sa@SD": {
    "chno": "219",
    "name": "Jeddah Radio",
@@ -1046,6 +1052,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "runs": 2,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlMasriyah.eg@SD": {
    "chno": "226",
    "name": "Al Masriyah",
@@ -1112,6 +1124,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "ChandelTV.tg@SD": {
+   "chno": "1104",
+   "name": "Chandel TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "CloudflareTV.us@SD": {
    "chno": "801",
    "name": "Cloudflare TV",
@@ -1130,6 +1148,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "DRTVInternational.cg@SD": {
+   "chno": "1092",
+   "name": "DRTV International",
+   "runs": 1,
+   "why": "URLError: <urlopen error [Errno 113] Host is unreachable>"
+  },
   "DellaTV.it@HD": {
    "chno": "1241",
    "name": "DellaTV",
@@ -1137,9 +1161,9 @@
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   "DiyaTV.us@SD": {
-   "chno": "978",
+   "chno": "977",
    "name": "Diya TV",
-   "runs": 1,
+   "runs": 2,
    "why": "URLError: <urlopen error timed out>"
   },
   "DocumentaryPlus.us@International": {
@@ -1172,6 +1196,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "EbS.be@SD": {
+   "chno": "1019",
+   "name": "EbS",
+   "runs": 1,
+   "why": "frozen"
+  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1201,12 +1231,6 @@
    "name": "Alerte à Malibu",
    "runs": 3,
    "why": "frozen"
-  },
-  "ForYouTV.cm@SD": {
-   "chno": "1061",
-   "name": "For You TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "Fox.us@KCPQ": {
    "chno": "990",
@@ -1305,16 +1329,10 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "ImpactNetwork.us@SD": {
-   "chno": "622",
+   "chno": "621",
    "name": "Impact Network",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "IuniorTV.it@SD": {
-   "chno": "1153",
-   "name": "Iunior TV",
-   "runs": 2,
-   "why": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert"
   },
   "JeddahRadio.sa@SD": {
    "chno": "219",
@@ -1361,14 +1379,20 @@
   "LCP.fr@SD": {
    "chno": "39",
    "name": "LCP",
-   "runs": 1,
-   "why": "variant HTTPError"
+   "runs": 2,
+   "why": "frozen"
   },
   "LaVozdeJesusHD.do@HD": {
    "chno": "1209",
    "name": "La Voz de Jesus HD",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "LauraDaveMediaTV.cm@SD": {
+   "chno": "1062",
+   "name": "Laura Dave Media TV",
+   "runs": 1,
+   "why": "frozen"
   },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
@@ -1399,6 +1423,12 @@
    "name": "MNT WWOR-TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "MTV.de@SD": {
+   "chno": "1136",
+   "name": "MTV (Germany)",
+   "runs": 1,
+   "why": "frozen"
   },
   "MasterChefsAcademyTV.uk@HD": {
    "chno": "1129",
@@ -1557,9 +1587,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "NorCastWeather.us@HD": {
-   "chno": "533",
+   "chno": "532",
    "name": "NorCast Weather",
-   "runs": 1,
+   "runs": 2,
    "why": "variant HTTP 200"
   },
   "OANPlus.us@KPVMLD": {
@@ -1941,9 +1971,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "WVCULP.us@SD": {
-   "chno": "791",
+   "chno": "790",
    "name": "WVCU-LP",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "WantedDeadorAlive.us@SD": {
@@ -1989,5 +2019,5 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   }
  },
- "last_run": "2026-12-15T14:37:19"
+ "last_run": "2026-12-16T02:37:07"
 }
