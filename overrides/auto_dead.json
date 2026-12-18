@@ -1,11 +1,5 @@
 {
  "dead": {
-  "111TV.it@SD": {
-   "chno": "1154",
-   "name": "111 TV",
-   "since": "2026-12-17",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "20MinutesTV.fr@SD": {
    "chno": "187",
    "name": "20 Minutes TV",
@@ -113,6 +107,18 @@
    "name": "Ausbiz",
    "since": "2026-11-15",
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
+  },
+  "BEKNews.us@SD": {
+   "chno": "491",
+   "name": "BEK News",
+   "since": "2026-12-18",
+   "why": "HTTPError: HTTP Error 421: Unknown"
+  },
+  "BEKSports.us@West": {
+   "chno": "566",
+   "name": "BEK Sports West",
+   "since": "2026-12-18",
+   "why": "HTTPError: HTTP Error 421: Unknown"
   },
   "BritBoxMysteries.us@SD": {
    "chno": "806",
@@ -252,6 +258,12 @@
    "since": "2026-10-26",
    "why": "URLError: <urlopen error timed out>"
   },
+  "FunVision.be@SD": {
+   "chno": "1053",
+   "name": "Fun Vision",
+   "since": "2026-12-18",
+   "why": "variant HTTPError"
+  },
   "GB200093HQ": {
    "chno": "375",
    "name": "Series K Legacy",
@@ -328,12 +340,6 @@
    "chno": "1206",
    "name": "Hype Visual Radio",
    "since": "2026-12-04",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "ImpactNetwork.us@SD": {
-   "chno": "621",
-   "name": "Impact Network",
-   "since": "2026-12-16",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "JeddahRadio.sa@SD": {
@@ -968,12 +974,6 @@
   }
  },
  "failing": {
-  "111TV.it@SD": {
-   "chno": "1154",
-   "name": "111 TV",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "20MinutesTV.fr@SD": {
    "chno": "187",
    "name": "20 Minutes TV",
@@ -1058,10 +1058,10 @@
    "runs": 3,
    "why": "frozen"
   },
-  "AlMaarefTV.qa@SD": {
-   "chno": "259",
-   "name": "Al Maaref TV",
-   "runs": 1,
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
@@ -1089,94 +1089,16 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "BEKNews.us@SD": {
-   "chno": "489",
+   "chno": "491",
    "name": "BEK News",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 421: Unknown"
   },
   "BEKSports.us@West": {
-   "chno": "564",
+   "chno": "566",
    "name": "BEK Sports West",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 421: Unknown"
-  },
-  "BFMAlsace.fr@SD": {
-   "chno": "189",
-   "name": "BFM Alsace",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMBusiness.fr@SD": {
-   "chno": "183",
-   "name": "BFM Business",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMCotedAzur.fr@SD": {
-   "chno": "190",
-   "name": "BFM Cote d'Azur",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMDICIAlpesduSud.fr@SD": {
-   "chno": "191",
-   "name": "BFM DICI Alpes du Sud",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMDICIHauteProvence.fr@SD": {
-   "chno": "192",
-   "name": "BFM DICI Haute-Provence",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMGrandLille.fr@SD": {
-   "chno": "193",
-   "name": "BFM Grand Lille",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMGrandLittoral.fr@SD": {
-   "chno": "194",
-   "name": "BFM Grand Littoral",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMLyon.fr@SD": {
-   "chno": "195",
-   "name": "BFM Lyon",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMMarseille.fr@SD": {
-   "chno": "196",
-   "name": "BFM Marseille",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMNormandie.fr@SD": {
-   "chno": "197",
-   "name": "BFM Normandie",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMTV.fr@SD": {
-   "chno": "182",
-   "name": "BFM TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMTechCo.fr@SD": {
-   "chno": "31",
-   "name": "BFM Tech & Co",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "BFMVar.fr@SD": {
-   "chno": "198",
-   "name": "BFM Var",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "BritBoxMysteries.us@SD": {
    "chno": "806",
@@ -1214,6 +1136,18 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "CelebritySceneTV.us@SD": {
+   "chno": "975",
+   "name": "Celebrity Scene TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "ChandelTV.tg@SD": {
+   "chno": "1105",
+   "name": "Chandel TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "CloudflareTV.us@SD": {
    "chno": "801",
    "name": "Cloudflare TV",
@@ -1243,6 +1177,12 @@
    "name": "DellaTV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "DeluxeDance.de@SD": {
+   "chno": "1136",
+   "name": "Deluxe Dance",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
@@ -1274,6 +1214,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "EbS.be@SD": {
+   "chno": "1020",
+   "name": "EbS",
+   "runs": 1,
+   "why": "frozen"
+  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1290,6 +1236,12 @@
    "chno": "1084",
    "name": "Ev-tele",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "FORTTV.ug@SD": {
+   "chno": "1265",
+   "name": "FORT TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1317,9 +1269,9 @@
    "why": "URLError: <urlopen error timed out>"
   },
   "FunVision.be@SD": {
-   "chno": "1050",
+   "chno": "1053",
    "name": "Fun Vision",
-   "runs": 2,
+   "runs": 3,
    "why": "variant HTTPError"
   },
   "GB200093HQ": {
@@ -1400,12 +1352,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "ImpactNetwork.us@SD": {
-   "chno": "621",
-   "name": "Impact Network",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "JeddahRadio.sa@SD": {
    "chno": "219",
    "name": "Jeddah Radio",
@@ -1422,6 +1368,12 @@
    "chno": "982",
    "name": "KNXV-TV 61.1",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "KTOO360TV.us@KTOOTV": {
+   "chno": "943",
+   "name": "KTOO 360TV KTOO-TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KaloopyTV.us@SD": {
@@ -1484,23 +1436,11 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
   },
-  "MTV.de@SD": {
-   "chno": "1135",
-   "name": "MTV (Germany)",
-   "runs": 2,
-   "why": "frozen"
-  },
   "MasterChefsAcademyTV.uk@HD": {
    "chno": "1129",
    "name": "Master Chefs Academy TV",
    "runs": 3,
    "why": "frozen"
-  },
-  "MinikaGo.tr@SD": {
-   "chno": "1263",
-   "name": "Minika Go",
-   "runs": 1,
-   "why": "URLError: <urlopen error timed out>"
   },
   "MiracleTVPlus.ci@SD": {
    "chno": "3799",
@@ -1670,6 +1610,12 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
+  "PascoTV.us@SD": {
+   "chno": "538",
+   "name": "Pasco TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "QVCStyleUK.uk": {
    "chno": "1697",
    "name": "QVC Style Ⓢ",
@@ -1683,9 +1629,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTeleGinen.ht@SD": {
-   "chno": "1075",
+   "chno": "1078",
    "name": "Radio Tele Ginen",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTelePuissance.us@SD": {
@@ -1825,24 +1771,6 @@
    "name": "TR24 Television",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "TV3.gh@SD": {
-   "chno": "1271",
-   "name": "TV3 (Ghana)",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 502: Bad Gateway"
-  },
-  "TVFamille.mq@SD": {
-   "chno": "1085",
-   "name": "TV Famille",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "TVManaEnglish.pt@SD": {
-   "chno": "1203",
-   "name": "TV Mana English",
-   "runs": 2,
-   "why": "frozen"
   },
   "TVSAPublicChannel.us@SD": {
    "chno": "998",
@@ -2085,5 +2013,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-17T14:37:41"
+ "last_run": "2026-12-18T02:37:02"
 }
