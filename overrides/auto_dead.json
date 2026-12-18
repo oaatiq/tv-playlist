@@ -84,6 +84,12 @@
    "since": "2026-10-13",
    "why": "frozen"
   },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "since": "2026-12-18",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlMasriyah.eg@SD": {
    "chno": "226",
    "name": "Al Masriyah",
@@ -257,12 +263,6 @@
    "name": "Francophonie24",
    "since": "2026-10-26",
    "why": "URLError: <urlopen error timed out>"
-  },
-  "FunVision.be@SD": {
-   "chno": "1053",
-   "name": "Fun Vision",
-   "since": "2026-12-18",
-   "why": "variant HTTPError"
   },
   "GB200093HQ": {
    "chno": "375",
@@ -592,6 +592,12 @@
    "chno": "1698",
    "name": "QVC UK Ⓢ",
    "since": "2026-10-27",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "RadioTeleGinen.ht@SD": {
+   "chno": "1076",
+   "name": "Radio Tele Ginen",
+   "since": "2026-12-18",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTelePuissance.us@SD": {
@@ -1061,7 +1067,7 @@
   "AlMaghribia.ma": {
    "chno": "18",
    "name": "Al Maghribia HD (backup)",
-   "runs": 2,
+   "runs": 4,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
@@ -1136,18 +1142,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "CelebritySceneTV.us@SD": {
-   "chno": "975",
-   "name": "Celebrity Scene TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "ChandelTV.tg@SD": {
-   "chno": "1105",
-   "name": "Chandel TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "CloudflareTV.us@SD": {
    "chno": "801",
    "name": "Cloudflare TV",
@@ -1179,9 +1173,9 @@
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
   "DeluxeDance.de@SD": {
-   "chno": "1136",
+   "chno": "1134",
    "name": "Deluxe Dance",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "DocumentaryPlus.us@International": {
@@ -1214,12 +1208,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1020",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1238,12 +1226,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "FORTTV.ug@SD": {
-   "chno": "1265",
-   "name": "FORT TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "FRBC4700001XG": {
    "chno": "1072",
    "name": "Génération Sitcoms",
@@ -1256,6 +1238,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "FashionFinds.us@SD": {
+   "chno": "837",
+   "name": "Fashion Finds",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
   "Fox.us@KCPQ": {
    "chno": "990",
    "name": "Fox (United States) KCPQ",
@@ -1267,12 +1255,6 @@
    "name": "Francophonie24",
    "runs": 3,
    "why": "URLError: <urlopen error timed out>"
-  },
-  "FunVision.be@SD": {
-   "chno": "1053",
-   "name": "Fun Vision",
-   "runs": 3,
-   "why": "variant HTTPError"
   },
   "GB200093HQ": {
    "chno": "375",
@@ -1370,17 +1352,17 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "KTOO360TV.us@KTOOTV": {
-   "chno": "943",
-   "name": "KTOO 360TV KTOO-TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "KaloopyTV.us@SD": {
    "chno": "872",
    "name": "Kaloopy TV",
    "runs": 3,
    "why": "URLError: <urlopen error timed out>"
+  },
+  "KantipurTV.np@HD": {
+   "chno": "1176",
+   "name": "Kantipur TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KassouaTV.bj@SD": {
    "chno": "1086",
@@ -1610,12 +1592,6 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
-  "PascoTV.us@SD": {
-   "chno": "538",
-   "name": "Pasco TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "QVCStyleUK.uk": {
    "chno": "1697",
    "name": "QVC Style Ⓢ",
@@ -1629,9 +1605,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTeleGinen.ht@SD": {
-   "chno": "1078",
+   "chno": "1076",
    "name": "Radio Tele Ginen",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTelePuissance.us@SD": {
@@ -2013,5 +1989,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-18T02:37:02"
+ "last_run": "2026-12-18T14:36:58"
 }
