@@ -150,12 +150,6 @@
    "since": "2026-11-13",
    "why": "frozen"
   },
-  "CapuchinTV.ke@SD": {
-   "chno": "1189",
-   "name": "Capuchin TV",
-   "since": "2026-12-02",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "CloudflareTV.us@SD": {
    "chno": "801",
    "name": "Cloudflare TV",
@@ -185,12 +179,6 @@
    "name": "DellaTV",
    "since": "2026-11-10",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "DeluxeDance.de@SD": {
-   "chno": "1132",
-   "name": "Deluxe Dance",
-   "since": "2026-12-19",
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
@@ -251,6 +239,12 @@
    "name": "Alerte à Malibu",
    "since": "2026-10-17",
    "why": "frozen"
+  },
+  "FashionFinds.us@SD": {
+   "chno": "837",
+   "name": "Fashion Finds",
+   "since": "2026-12-19",
+   "why": "variant HTTPError"
   },
   "Fox.us@KCPQ": {
    "chno": "990",
@@ -366,6 +360,12 @@
    "since": "2026-11-26",
    "why": "URLError: <urlopen error timed out>"
   },
+  "KantipurTV.np@HD": {
+   "chno": "1175",
+   "name": "Kantipur TV",
+   "since": "2026-12-19",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "KassouaTV.bj@SD": {
    "chno": "1086",
    "name": "KassouaTV",
@@ -460,12 +460,6 @@
    "chno": "3955",
    "name": "Mooz Retro",
    "since": "2026-10-21",
-   "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "MyCinemaEurope.ch@SD": {
-   "chno": "1118",
-   "name": "My Cinema Europe",
-   "since": "2026-12-07",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MyZenTV.fr@SD": {
@@ -1046,6 +1040,12 @@
    "runs": 3,
    "why": "variant HTTPError"
   },
+  "AfrikInfoTV.gn@SD": {
+   "chno": "1071",
+   "name": "Afrik Info TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AfroMagicChannel.ci@SD": {
    "chno": "3796",
    "name": "Afro Magic Channel",
@@ -1130,24 +1130,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "CapuchinTV.ke@SD": {
-   "chno": "1189",
-   "name": "Capuchin TV",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "CerritosTV3.us@SD": {
-   "chno": "924",
-   "name": "Cerritos TV3",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "ChandelTV.tg@SD": {
-   "chno": "1101",
-   "name": "Chandel TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "CloudflareTV.us@SD": {
    "chno": "801",
    "name": "Cloudflare TV",
@@ -1177,12 +1159,6 @@
    "name": "DellaTV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "DeluxeDance.de@SD": {
-   "chno": "1132",
-   "name": "Deluxe Dance",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
@@ -1214,12 +1190,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1017",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1238,12 +1208,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "FORTTV.ug@SD": {
-   "chno": "1262",
-   "name": "FORT TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "FRBC4700001XG": {
    "chno": "1072",
    "name": "Génération Sitcoms",
@@ -1257,9 +1221,9 @@
    "why": "frozen"
   },
   "FashionFinds.us@SD": {
-   "chno": "835",
+   "chno": "837",
    "name": "Fashion Finds",
-   "runs": 2,
+   "runs": 3,
    "why": "variant HTTPError"
   },
   "Fox.us@KCPQ": {
@@ -1273,12 +1237,6 @@
    "name": "Francophonie24",
    "runs": 3,
    "why": "URLError: <urlopen error timed out>"
-  },
-  "FunVision.be@SD": {
-   "chno": "1050",
-   "name": "Fun Vision",
-   "runs": 1,
-   "why": "variant HTTPError"
   },
   "GB200093HQ": {
    "chno": "375",
@@ -1376,6 +1334,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "KalacTV.gn@SD": {
+   "chno": "1073",
+   "name": "Kalac TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error th"
+  },
   "KaloopyTV.us@SD": {
    "chno": "872",
    "name": "Kaloopy TV",
@@ -1383,9 +1347,9 @@
    "why": "URLError: <urlopen error timed out>"
   },
   "KantipurTV.np@HD": {
-   "chno": "1174",
+   "chno": "1175",
    "name": "Kantipur TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KassouaTV.bj@SD": {
@@ -1485,16 +1449,10 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "Motorvision.de@SD": {
-   "chno": "1030",
+   "chno": "1032",
    "name": "Motorvision",
-   "runs": 1,
+   "runs": 2,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
-  },
-  "MyCinemaEurope.ch@SD": {
-   "chno": "1118",
-   "name": "My Cinema Europe",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MyZenTV.fr@SD": {
    "chno": "1110",
@@ -2019,5 +1977,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-19T02:36:50"
+ "last_run": "2026-12-19T14:37:07"
 }
