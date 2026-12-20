@@ -84,6 +84,12 @@
    "since": "2026-10-13",
    "why": "frozen"
   },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "since": "2026-12-20",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlMasriyah.eg@SD": {
    "chno": "226",
    "name": "Al Masriyah",
@@ -353,6 +359,12 @@
    "name": "KNXV-TV 61.1",
    "since": "2026-11-20",
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "KalacTV.gn@SD": {
+   "chno": "1072",
+   "name": "Kalac TV",
+   "since": "2026-12-20",
+   "why": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error th"
   },
   "KaloopyTV.us@SD": {
    "chno": "872",
@@ -1040,6 +1052,12 @@
    "runs": 3,
    "why": "variant HTTPError"
   },
+  "AfrikInfoTV.gn@SD": {
+   "chno": "1070",
+   "name": "Afrik Info TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AfroMagicChannel.ci@SD": {
    "chno": "3796",
    "name": "Afro Magic Channel",
@@ -1061,7 +1079,7 @@
   "AlMaghribia.ma": {
    "chno": "18",
    "name": "Al Maghribia HD (backup)",
-   "runs": 2,
+   "runs": 4,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
@@ -1100,6 +1118,84 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 421: Unknown"
   },
+  "BFMAlsace.fr@SD": {
+   "chno": "190",
+   "name": "BFM Alsace",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMBusiness.fr@SD": {
+   "chno": "184",
+   "name": "BFM Business",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMCotedAzur.fr@SD": {
+   "chno": "191",
+   "name": "BFM Cote d'Azur",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMDICIAlpesduSud.fr@SD": {
+   "chno": "192",
+   "name": "BFM DICI Alpes du Sud",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMDICIHauteProvence.fr@SD": {
+   "chno": "193",
+   "name": "BFM DICI Haute-Provence",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMGrandLille.fr@SD": {
+   "chno": "194",
+   "name": "BFM Grand Lille",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMGrandLittoral.fr@SD": {
+   "chno": "195",
+   "name": "BFM Grand Littoral",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMLyon.fr@SD": {
+   "chno": "196",
+   "name": "BFM Lyon",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMMarseille.fr@SD": {
+   "chno": "197",
+   "name": "BFM Marseille",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMNormandie.fr@SD": {
+   "chno": "198",
+   "name": "BFM Normandie",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMTV.fr@SD": {
+   "chno": "183",
+   "name": "BFM TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMTechCo.fr@SD": {
+   "chno": "31",
+   "name": "BFM Tech & Co",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "BFMVar.fr@SD": {
+   "chno": "199",
+   "name": "BFM Var",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "BritBoxMysteries.us@SD": {
    "chno": "806",
    "name": "BritBox Mysteries",
@@ -1133,7 +1229,7 @@
   "CanalPlus.fr": {
    "chno": "182",
    "name": "Canal+",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "CloudflareTV.us@SD": {
@@ -1196,12 +1292,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1018",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1249,6 +1339,12 @@
    "name": "Francophonie24",
    "runs": 3,
    "why": "URLError: <urlopen error timed out>"
+  },
+  "FunVision.be@SD": {
+   "chno": "1051",
+   "name": "Fun Vision",
+   "runs": 1,
+   "why": "variant HTTPError"
   },
   "GB200093HQ": {
    "chno": "375",
@@ -1328,6 +1424,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "InooroTV.ke@SD": {
+   "chno": "1163",
+   "name": "Inooro TV",
+   "runs": 1,
+   "why": "frozen"
+  },
   "JeddahRadio.sa@SD": {
    "chno": "219",
    "name": "Jeddah Radio",
@@ -1346,10 +1448,16 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "KTOO360TV.us@KTOOTV": {
+   "chno": "942",
+   "name": "KTOO 360TV KTOO-TV",
+   "runs": 1,
+   "why": "variant HTTP 200"
+  },
   "KalacTV.gn@SD": {
    "chno": "1072",
    "name": "Kalac TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error th"
   },
   "KaloopyTV.us@SD": {
@@ -1391,7 +1499,7 @@
   "LauraDaveMediaTV.cm@SD": {
    "chno": "1062",
    "name": "Laura Dave Media TV",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "LittleGuyanaTV.us@SD": {
@@ -1427,7 +1535,7 @@
   "MTV.de@SD": {
    "chno": "1135",
    "name": "MTV (Germany)",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "MasterChefsAcademyTV.uk@HD": {
@@ -1472,12 +1580,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "MorningCloudTV.ke@SD": {
-   "chno": "1162",
-   "name": "Morning Cloud TV",
-   "runs": 1,
-   "why": "variant HTTPError"
-  },
   "Motorvision.de@SD": {
    "chno": "1031",
    "name": "Motorvision",
@@ -1487,7 +1589,7 @@
   "MyCinemaEurope.ch@SD": {
    "chno": "1099",
    "name": "My Cinema Europe",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MyZenTV.fr@SD": {
@@ -1598,6 +1700,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "NorCastWeather.us@HD": {
+   "chno": "533",
+   "name": "NorCast Weather",
+   "runs": 1,
+   "why": "variant HTTP 200"
+  },
   "OANPlus.us@KPVMLD": {
    "chno": "540",
    "name": "OAN Plus KPVM-LD",
@@ -1607,7 +1715,7 @@
   "OmideIranTV.us@SD": {
    "chno": "1144",
    "name": "Omid e Iran TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "PanafricanMediaTV.cm@SD": {
@@ -1626,18 +1734,6 @@
    "chno": "1698",
    "name": "QVC UK Ⓢ",
    "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "QatarTelevision.qa@SD": {
-   "chno": "264",
-   "name": "Qatar Television",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "QatarTelevision2.qa@SD": {
-   "chno": "265",
-   "name": "Qatar Television 2",
-   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTeleGinen.ht@SD": {
@@ -1988,12 +2084,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "WWONTVChannel48.us@SD": {
-   "chno": "654",
-   "name": "WWON-TV Channel 48",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "WantedDeadorAlive.us@SD": {
    "chno": "673",
    "name": "Wanted: Dead or Alive",
@@ -2024,12 +2114,6 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
-  "XPTV1.es@SD": {
-   "chno": "1238",
-   "name": "XPTV1",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "ZeeOne.uk@UK": {
    "chno": "347",
    "name": "Zee One",
@@ -2037,5 +2121,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-20T02:37:05"
+ "last_run": "2026-12-20T14:37:12"
 }
