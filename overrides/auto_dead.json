@@ -462,6 +462,12 @@
    "since": "2026-10-21",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "Motorvision.de@SD": {
+   "chno": "1031",
+   "name": "Motorvision",
+   "since": "2026-12-20",
+   "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
+  },
   "MyZenTV.fr@SD": {
    "chno": "1110",
    "name": "MyZen TV",
@@ -557,12 +563,6 @@
    "name": "Newsy",
    "since": "2026-12-13",
    "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "NorCastWeather.us@HD": {
-   "chno": "532",
-   "name": "NorCast Weather",
-   "since": "2026-12-16",
-   "why": "variant HTTP 200"
   },
   "OANPlus.us@KPVMLD": {
    "chno": "540",
@@ -1040,12 +1040,6 @@
    "runs": 3,
    "why": "variant HTTPError"
   },
-  "AfrikInfoTV.gn@SD": {
-   "chno": "1071",
-   "name": "Afrik Info TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "AfroMagicChannel.ci@SD": {
    "chno": "3796",
    "name": "Afro Magic Channel",
@@ -1063,6 +1057,12 @@
    "name": "Al Ghad TV",
    "runs": 3,
    "why": "frozen"
+  },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "runs": 2,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
    "chno": "226",
@@ -1130,6 +1130,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "CanalPlus.fr": {
+   "chno": "182",
+   "name": "Canal+",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 401: Unauthorized"
+  },
   "CloudflareTV.us@SD": {
    "chno": "801",
    "name": "Cloudflare TV",
@@ -1188,6 +1194,12 @@
    "chno": "1144",
    "name": "ERi-TV 1",
    "runs": 3,
+   "why": "frozen"
+  },
+  "EbS.be@SD": {
+   "chno": "1018",
+   "name": "EbS",
+   "runs": 1,
    "why": "frozen"
   },
   "EbonyTVbyLionsgate.us@SD": {
@@ -1335,9 +1347,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KalacTV.gn@SD": {
-   "chno": "1073",
+   "chno": "1072",
    "name": "Kalac TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 302: The HTTP server returned a redirect error th"
   },
   "KaloopyTV.us@SD": {
@@ -1376,6 +1388,12 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
+  "LauraDaveMediaTV.cm@SD": {
+   "chno": "1062",
+   "name": "Laura Dave Media TV",
+   "runs": 1,
+   "why": "frozen"
+  },
   "LittleGuyanaTV.us@SD": {
    "chno": "1042",
    "name": "Little Guyana TV",
@@ -1405,6 +1423,12 @@
    "name": "MNT WWOR-TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 401: Unauthorized"
+  },
+  "MTV.de@SD": {
+   "chno": "1135",
+   "name": "MTV (Germany)",
+   "runs": 1,
+   "why": "frozen"
   },
   "MasterChefsAcademyTV.uk@HD": {
    "chno": "1129",
@@ -1448,11 +1472,23 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "MorningCloudTV.ke@SD": {
+   "chno": "1162",
+   "name": "Morning Cloud TV",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
   "Motorvision.de@SD": {
-   "chno": "1032",
+   "chno": "1031",
    "name": "Motorvision",
-   "runs": 2,
+   "runs": 3,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
+  },
+  "MyCinemaEurope.ch@SD": {
+   "chno": "1099",
+   "name": "My Cinema Europe",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MyZenTV.fr@SD": {
    "chno": "1110",
@@ -1562,16 +1598,16 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "NorCastWeather.us@HD": {
-   "chno": "532",
-   "name": "NorCast Weather",
-   "runs": 3,
-   "why": "variant HTTP 200"
-  },
   "OANPlus.us@KPVMLD": {
    "chno": "540",
    "name": "OAN Plus KPVM-LD",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "OmideIranTV.us@SD": {
+   "chno": "1144",
+   "name": "Omid e Iran TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "PanafricanMediaTV.cm@SD": {
@@ -1590,6 +1626,18 @@
    "chno": "1698",
    "name": "QVC UK Ⓢ",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "QatarTelevision.qa@SD": {
+   "chno": "264",
+   "name": "Qatar Television",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "QatarTelevision2.qa@SD": {
+   "chno": "265",
+   "name": "Qatar Television 2",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTeleGinen.ht@SD": {
@@ -1940,6 +1988,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "WWONTVChannel48.us@SD": {
+   "chno": "654",
+   "name": "WWON-TV Channel 48",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "WantedDeadorAlive.us@SD": {
    "chno": "673",
    "name": "Wanted: Dead or Alive",
@@ -1970,6 +2024,12 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
+  "XPTV1.es@SD": {
+   "chno": "1238",
+   "name": "XPTV1",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "ZeeOne.uk@UK": {
    "chno": "347",
    "name": "Zee One",
@@ -1977,5 +2037,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-19T14:37:07"
+ "last_run": "2026-12-20T02:37:05"
 }
