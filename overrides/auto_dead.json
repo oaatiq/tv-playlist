@@ -150,6 +150,12 @@
    "since": "2026-12-21",
    "why": "HTTPError: HTTP Error 401: Unauthorized"
   },
+  "ChampionTV.ci@SD": {
+   "chno": "1080",
+   "name": "Champion TV",
+   "since": "2026-12-24",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "CloudflareTV.us@SD": {
    "chno": "801",
    "name": "Cloudflare TV",
@@ -564,6 +570,12 @@
    "since": "2026-12-13",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "NorCastWeather.us@HD": {
+   "chno": "532",
+   "name": "NorCast Weather",
+   "since": "2026-12-24",
+   "why": "variant HTTP 200"
+  },
   "PBCTVChannel20.us@SD": {
    "chno": "541",
    "name": "PBC TV Channel 20",
@@ -719,6 +731,12 @@
    "name": "TMZ",
    "since": "2026-11-20",
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "TODAYAllDay.us@SD": {
+   "chno": "549",
+   "name": "TODAY All Day",
+   "since": "2026-12-24",
+   "why": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   "TR24Television.cm@SD": {
    "chno": "1075",
@@ -930,12 +948,6 @@
    "since": "2026-10-22",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "VAMTV.cw@SD": {
-   "chno": "1119",
-   "name": "VAM TV",
-   "since": "2026-12-23",
-   "why": "not a playlist"
-  },
   "VietnamToday.vn@HD": {
    "chno": "1277",
    "name": "Vietnam Today",
@@ -1047,21 +1059,21 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "ATXN1.us@SD": {
-   "chno": "489",
+   "chno": "488",
    "name": "ATXN1",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "ATXN2.us@SD": {
-   "chno": "490",
+   "chno": "489",
    "name": "ATXN2",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "ATXN3.us@SD": {
-   "chno": "795",
+   "chno": "793",
    "name": "ATXN3",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "AbdulmajeedAbdullah.sa@SD": {
@@ -1081,6 +1093,12 @@
    "name": "Al Ghad TV",
    "runs": 3,
    "why": "frozen"
+  },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "runs": 2,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
    "chno": "226",
@@ -1155,9 +1173,15 @@
    "why": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "ChampionTV.ci@SD": {
-   "chno": "1082",
+   "chno": "1080",
    "name": "Champion TV",
-   "runs": 2,
+   "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "ChandelTV.tg@SD": {
+   "chno": "1102",
+   "name": "Chandel TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CloudflareTV.us@SD": {
@@ -1190,12 +1214,6 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
-  "Diaspora24.sn@SD": {
-   "chno": "1093",
-   "name": "Diaspora 24",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
    "name": "Documentary+ International",
@@ -1226,10 +1244,22 @@
    "runs": 3,
    "why": "frozen"
   },
+  "EbS.be@SD": {
+   "chno": "1019",
+   "name": "EbS",
+   "runs": 1,
+   "why": "frozen"
+  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "Esaie45Tele.cg@SD": {
+   "chno": "1090",
+   "name": "Esaie 45 Tele",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "Evtele.cg@SD": {
@@ -1239,9 +1269,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FORTTV.ug@SD": {
-   "chno": "1264",
+   "chno": "1262",
    "name": "FORT TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1263,9 +1293,9 @@
    "why": "variant HTTPError"
   },
   "ForYouTV.cm@SD": {
-   "chno": "1061",
+   "chno": "1059",
    "name": "For You TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "Fox.us@KCPQ": {
@@ -1279,12 +1309,6 @@
    "name": "Francophonie24",
    "runs": 3,
    "why": "URLError: <urlopen error timed out>"
-  },
-  "FunVision.be@SD": {
-   "chno": "1053",
-   "name": "Fun Vision",
-   "runs": 1,
-   "why": "variant HTTPError"
   },
   "GB200093HQ": {
    "chno": "375",
@@ -1382,10 +1406,16 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "KTV2.kw@SD": {
-   "chno": "1165",
-   "name": "KTV 2",
+  "KRCTV.ug@SD": {
+   "chno": "1263",
+   "name": "KRC TV",
    "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "KTV2.kw@SD": {
+   "chno": "1163",
+   "name": "KTV 2",
+   "runs": 2,
    "why": "HTTPError: HTTP Error 403: Missing stime"
   },
   "KTVSport.kw@SD": {
@@ -1424,22 +1454,22 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "LCP.fr@SD": {
-   "chno": "39",
-   "name": "LCP",
-   "runs": 1,
-   "why": "frozen"
-  },
   "LaVozdeJesusHD.do@HD": {
    "chno": "1209",
    "name": "La Voz de Jesus HD",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
-  "LexTV.us@SD": {
-   "chno": "523",
-   "name": "Lex TV",
+  "LauraDaveMediaTV.cm@SD": {
+   "chno": "1062",
+   "name": "Laura Dave Media TV",
    "runs": 1,
+   "why": "frozen"
+  },
+  "LexTV.us@SD": {
+   "chno": "522",
+   "name": "Lex TV",
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "LittleGuyanaTV.us@SD": {
@@ -1460,11 +1490,29 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "LollywoodHDTV.cd@SD": {
+   "chno": "1064",
+   "name": "Lollywood HD TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "MBCLoud.sa@SD": {
    "chno": "1231",
    "name": "MBC Loud",
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "MTV.de@SD": {
+   "chno": "1133",
+   "name": "MTV (Germany)",
+   "runs": 1,
+   "why": "frozen"
+  },
+  "MarjaeyatTVEnglish.iq@SD": {
+   "chno": "1144",
+   "name": "Marjaeyat TV English",
+   "runs": 1,
+   "why": "frozen"
   },
   "MasterChefsAcademyTV.uk@HD": {
    "chno": "1129",
@@ -1629,10 +1677,16 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "NorCastWeather.us@HD": {
-   "chno": "533",
+   "chno": "532",
    "name": "NorCast Weather",
-   "runs": 2,
+   "runs": 3,
    "why": "variant HTTP 200"
+  },
+  "OTV.gh@SD": {
+   "chno": "1135",
+   "name": "OTV (Ghana)",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "PBCTVChannel20.us@SD": {
    "chno": "541",
@@ -1791,9 +1845,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TODAYAllDay.us@SD": {
-   "chno": "551",
+   "chno": "549",
    "name": "TODAY All Day",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   "TR24Television.cm@SD": {
@@ -2006,12 +2060,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "VAMTV.cw@SD": {
-   "chno": "1119",
-   "name": "VAM TV",
-   "runs": 3,
-   "why": "not a playlist"
-  },
   "VietnamToday.vn@HD": {
    "chno": "1277",
    "name": "Vietnam Today",
@@ -2061,5 +2109,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-23T14:37:04"
+ "last_run": "2026-12-24T02:37:18"
 }
