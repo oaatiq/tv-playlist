@@ -72,6 +72,12 @@
    "since": "2026-10-16",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "AfrocultureTV.ci@SD": {
+   "chno": "1080",
+   "name": "Afroculture TV",
+   "since": "2026-12-26",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlGhadTV.eg@SD": {
    "chno": "1260",
    "name": "Al Ghad TV",
@@ -401,6 +407,12 @@
    "name": "La Voz de Jesus HD",
    "since": "2026-11-10",
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
+  },
+  "LauraDaveMediaTV.cm@SD": {
+   "chno": "1060",
+   "name": "Laura Dave Media TV",
+   "since": "2026-12-26",
+   "why": "frozen"
   },
   "LexTV.us@SD": {
    "chno": "522",
@@ -756,6 +768,12 @@
    "since": "2026-12-07",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "TVCBenin.bj@SD": {
+   "chno": "1055",
+   "name": "TVC Benin",
+   "since": "2026-12-26",
+   "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
   "TVSAPublicChannel.us@SD": {
    "chno": "998",
    "name": "TVSA Public Channel",
@@ -1070,24 +1088,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "ATXN1.us@SD": {
-   "chno": "488",
-   "name": "ATXN1",
-   "runs": 1,
-   "why": "frozen"
-  },
-  "ATXN2.us@SD": {
-   "chno": "489",
-   "name": "ATXN2",
-   "runs": 1,
-   "why": "frozen"
-  },
-  "ATXN3.us@SD": {
-   "chno": "790",
-   "name": "ATXN3",
-   "runs": 1,
-   "why": "frozen"
-  },
   "AbdulmajeedAbdullah.sa@SD": {
    "chno": "1210",
    "name": "Abdulmajeed Abdullah",
@@ -1101,9 +1101,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AfrocultureTV.ci@SD": {
-   "chno": "1081",
+   "chno": "1080",
    "name": "Afroculture TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlGhadTV.eg@SD": {
@@ -1111,6 +1111,12 @@
    "name": "Al Ghad TV",
    "runs": 3,
    "why": "frozen"
+  },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
+   "runs": 2,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
    "chno": "226",
@@ -1178,6 +1184,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "CNews.fr@SD": {
+   "chno": "34",
+   "name": "CNews",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
   "CanalPlus.fr": {
    "chno": "180",
    "name": "Canal+",
@@ -1202,24 +1214,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "DCC.us@SD": {
-   "chno": "509",
-   "name": "DCC",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 522: <none>"
-  },
-  "DCCouncilHearingRoom120.us@SD": {
-   "chno": "508",
-   "name": "DC Council Hearing Room 120",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 522: <none>"
-  },
-  "DKN.us@SD": {
-   "chno": "796",
-   "name": "DKN",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 522: <none>"
-  },
   "DRTVInternational.cg@SD": {
    "chno": "1087",
    "name": "DRTV International",
@@ -1231,12 +1225,6 @@
    "name": "DellaTV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "DistrictofColumbiaNetwork.us@SD": {
-   "chno": "511",
-   "name": "District of Columbia Network",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 522: <none>"
   },
   "DocumentaryPlus.us@International": {
    "chno": "1127",
@@ -1268,6 +1256,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "EbS.be@SD": {
+   "chno": "1017",
+   "name": "EbS",
+   "runs": 1,
+   "why": "frozen"
+  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1280,10 +1274,22 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "Europe1TV.fr@HD": {
+   "chno": "38",
+   "name": "Europe 1 TV",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
   "Evtele.cg@SD": {
    "chno": "1084",
    "name": "Ev-tele",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "FORTTV.ug@SD": {
+   "chno": "1259",
+   "name": "FORT TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1382,6 +1388,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "HSN.us@West": {
+   "chno": "840",
+   "name": "HSN West",
+   "runs": 1,
+   "why": "frozen"
+  },
   "HardKnocksFightingChampionship.pl@SD": {
    "chno": "3935",
    "name": "Hard Knocks Fighting Championship",
@@ -1454,6 +1466,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "LCP.fr@SD": {
+   "chno": "39",
+   "name": "LCP",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
   "LaVozdeJesusHD.do@HD": {
    "chno": "1209",
    "name": "La Voz de Jesus HD",
@@ -1463,14 +1481,8 @@
   "LauraDaveMediaTV.cm@SD": {
    "chno": "1060",
    "name": "Laura Dave Media TV",
-   "runs": 2,
+   "runs": 3,
    "why": "frozen"
-  },
-  "LeNouveauManagerTV.bj@SD": {
-   "chno": "1054",
-   "name": "Le Nouveau Manager TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "LexTV.us@SD": {
    "chno": "522",
@@ -1496,6 +1508,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "LollywoodHDTV.cd@SD": {
+   "chno": "1062",
+   "name": "Lollywood HD TV",
+   "runs": 1,
+   "why": "not a playlist"
+  },
   "MBCLoud.sa@SD": {
    "chno": "1231",
    "name": "MBC Loud",
@@ -1503,9 +1521,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MTV.de@SD": {
-   "chno": "1132",
+   "chno": "1131",
    "name": "MTV (Germany)",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "MasterChefsAcademyTV.uk@HD": {
@@ -1706,6 +1724,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "RadioTeleGinen.ht@SD": {
+   "chno": "1072",
+   "name": "Radio Tele Ginen",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "RadioTelePuissance.us@SD": {
    "chno": "1131",
    "name": "Radio Tele Puissance",
@@ -1823,7 +1847,7 @@
   "TBNArmenia.us@SD": {
    "chno": "990",
    "name": "TBN Armenia",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TCT.us@SD": {
@@ -1853,7 +1877,7 @@
   "TVCBenin.bj@SD": {
    "chno": "1055",
    "name": "TVC Benin",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "TVSAPublicChannel.us@SD": {
@@ -2109,5 +2133,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-25T14:37:00"
+ "last_run": "2026-12-26T02:37:04"
 }
