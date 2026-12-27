@@ -60,6 +60,24 @@
    "since": "2026-10-13",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "ATXN1.us@SD": {
+   "chno": "489",
+   "name": "ATXN1",
+   "since": "2026-12-27",
+   "why": "frozen"
+  },
+  "ATXN2.us@SD": {
+   "chno": "490",
+   "name": "ATXN2",
+   "since": "2026-12-27",
+   "why": "frozen"
+  },
+  "ATXN3.us@SD": {
+   "chno": "791",
+   "name": "ATXN3",
+   "since": "2026-12-27",
+   "why": "frozen"
+  },
   "AbdulmajeedAbdullah.sa@SD": {
    "chno": "1210",
    "name": "Abdulmajeed Abdullah",
@@ -966,6 +984,12 @@
    "since": "2026-10-22",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "ViaMatele.fr@SD": {
+   "chno": "180",
+   "name": "ViaMatele",
+   "since": "2026-12-27",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "VietnamToday.vn@HD": {
    "chno": "1277",
    "name": "Vietnam Today",
@@ -1077,21 +1101,21 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "ATXN1.us@SD": {
-   "chno": "486",
+   "chno": "489",
    "name": "ATXN1",
-   "runs": 2,
+   "runs": 3,
    "why": "frozen"
   },
   "ATXN2.us@SD": {
-   "chno": "487",
+   "chno": "490",
    "name": "ATXN2",
-   "runs": 2,
+   "runs": 3,
    "why": "frozen"
   },
   "ATXN3.us@SD": {
-   "chno": "788",
+   "chno": "791",
    "name": "ATXN3",
-   "runs": 2,
+   "runs": 3,
    "why": "frozen"
   },
   "AbdulmajeedAbdullah.sa@SD": {
@@ -1244,12 +1268,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1015",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1291,6 +1309,12 @@
    "name": "Francophonie24",
    "runs": 3,
    "why": "URLError: <urlopen error timed out>"
+  },
+  "FunVision.be@SD": {
+   "chno": "1049",
+   "name": "Fun Vision",
+   "runs": 1,
+   "why": "variant HTTPError"
   },
   "GB200093HQ": {
    "chno": "375",
@@ -1369,12 +1393,6 @@
    "name": "Hard Knocks Fighting Championship",
    "runs": 3,
    "why": "frozen"
-  },
-  "HopeChannelPhilippines.ph@SD": {
-   "chno": "1177",
-   "name": "Hope Channel Philippines",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "HypeVisualRadio.nl@SD": {
    "chno": "1206",
@@ -1473,9 +1491,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "LollywoodHDTV.cd@SD": {
-   "chno": "1058",
+   "chno": "1060",
    "name": "Lollywood HD TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "MBCLoud.sa@SD": {
@@ -1485,9 +1503,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MTV.de@SD": {
-   "chno": "1126",
+   "chno": "1129",
    "name": "MTV (Germany)",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "MasterChefsAcademyTV.uk@HD": {
@@ -1531,12 +1549,6 @@
    "name": "Mooz Retro",
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
-  },
-  "MorningCloudTV.ke@SD": {
-   "chno": "1153",
-   "name": "Morning Cloud TV",
-   "runs": 1,
-   "why": "variant HTTPError"
   },
   "Motorvision.de@SD": {
    "chno": "1031",
@@ -1694,6 +1706,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "RadioTeleGinen.ht@SD": {
+   "chno": "1070",
+   "name": "Radio Tele Ginen",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "RadioTelePuissance.us@SD": {
    "chno": "1131",
    "name": "Radio Tele Puissance",
@@ -1831,12 +1849,6 @@
    "name": "TR24 Television",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "TV3.gh@SD": {
-   "chno": "1261",
-   "name": "TV3 (Ghana)",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 502: Bad Gateway"
   },
   "TVCBenin.bj@SD": {
    "chno": "1055",
@@ -2049,9 +2061,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "ViaMatele.fr@SD": {
-   "chno": "178",
+   "chno": "180",
    "name": "ViaMatele",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "VietnamToday.vn@HD": {
@@ -2060,17 +2072,17 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "WWONTVChannel48.us@SD": {
-   "chno": "650",
-   "name": "WWON-TV Channel 48",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "WantedDeadorAlive.us@SD": {
    "chno": "673",
    "name": "Wanted: Dead or Alive",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "X1027FM.aw@SD": {
+   "chno": "1107",
+   "name": "X 102.7 FM",
+   "runs": 1,
+   "why": "variant HTTPError"
   },
   "XITEHits.nl@Germany": {
    "chno": "1163",
@@ -2109,5 +2121,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-27T02:37:01"
+ "last_run": "2026-12-27T14:37:09"
 }
