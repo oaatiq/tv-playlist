@@ -90,10 +90,28 @@
    "since": "2026-12-02",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "AsharqDiscovery.sa@SD": {
+   "chno": "212",
+   "name": "Asharq Discovery",
+   "since": "2026-12-29",
+   "why": "frozen"
+  },
+  "AsharqDocumentary.sa@SD": {
+   "chno": "213",
+   "name": "Asharq Documentary",
+   "since": "2026-12-29",
+   "why": "frozen"
+  },
   "AsharqNews.sa@SD": {
    "chno": "201",
    "name": "Asharq News",
    "since": "2026-12-04",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "AsharqRadio.sa@SD": {
+   "chno": "214",
+   "name": "Asharq Radio",
+   "since": "2026-12-29",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AusbizTV.au": {
@@ -1046,17 +1064,29 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "ADNTVPlus.fr@SD": {
-   "chno": "106",
-   "name": "ADN TV+",
-   "runs": 1,
-   "why": "frozen"
-  },
   "ADOTV.bj@SD": {
    "chno": "3759",
    "name": "ADO TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "ATXN1.us@SD": {
+   "chno": "488",
+   "name": "ATXN1",
+   "runs": 1,
+   "why": "frozen"
+  },
+  "ATXN2.us@SD": {
+   "chno": "489",
+   "name": "ATXN2",
+   "runs": 1,
+   "why": "frozen"
+  },
+  "ATXN3.us@SD": {
+   "chno": "791",
+   "name": "ATXN3",
+   "runs": 1,
+   "why": "frozen"
   },
   "AbdulmajeedAbdullah.sa@SD": {
    "chno": "1210",
@@ -1082,6 +1112,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "AlQamarTV.ae@SD": {
+   "chno": "243",
+   "name": "Al Qamar TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlwesamTV.sa@SD": {
    "chno": "214",
    "name": "Alwesam TV",
@@ -1089,15 +1125,15 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AsharqDiscovery.sa@SD": {
-   "chno": "210",
+   "chno": "212",
    "name": "Asharq Discovery",
-   "runs": 2,
+   "runs": 3,
    "why": "frozen"
   },
   "AsharqDocumentary.sa@SD": {
-   "chno": "211",
+   "chno": "213",
    "name": "Asharq Documentary",
-   "runs": 2,
+   "runs": 3,
    "why": "frozen"
   },
   "AsharqNews.sa@SD": {
@@ -1107,9 +1143,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AsharqRadio.sa@SD": {
-   "chno": "212",
+   "chno": "214",
    "name": "Asharq Radio",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AusbizTV.au": {
@@ -1160,22 +1196,16 @@
    "runs": 3,
    "why": "frozen"
   },
-  "CapuchinTV.ke@SD": {
-   "chno": "1152",
-   "name": "Capuchin TV",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "ChannelS.bd@SD": {
-   "chno": "1108",
+   "chno": "1115",
    "name": "Channel S (Bangladesh)",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "ChannelS.uk@SD": {
-   "chno": "1109",
+   "chno": "1116",
    "name": "Channel S (United Kingdom)",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CloudflareTV.us@SD": {
@@ -1238,12 +1268,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1012",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1266,12 +1290,6 @@
    "chno": "1067",
    "name": "Alerte à Malibu",
    "runs": 3,
-   "why": "frozen"
-  },
-  "FRBD5100001ZA": {
-   "chno": "105",
-   "name": "ADN",
-   "runs": 1,
    "why": "frozen"
   },
   "FashionFinds.us@SD": {
@@ -1358,11 +1376,11 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "GuardianTalkRadio.bs@SD": {
-   "chno": "1106",
-   "name": "Guardian Talk Radio",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
+  "HSN.us@West": {
+   "chno": "841",
+   "name": "HSN West",
+   "runs": 1,
+   "why": "frozen"
   },
   "HardKnocksFightingChampionship.pl@SD": {
    "chno": "3935",
@@ -1407,9 +1425,9 @@
    "why": "URLError: <urlopen error timed out>"
   },
   "KantipurTV.np@HD": {
-   "chno": "1166",
+   "chno": "1173",
    "name": "Kantipur TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KassouaTV.bj@SD": {
@@ -1467,9 +1485,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "MTV.de@SD": {
-   "chno": "1126",
+   "chno": "1133",
    "name": "MTV (Germany)",
-   "runs": 1,
+   "runs": 2,
    "why": "frozen"
   },
   "MasterChefsAcademyTV.uk@HD": {
@@ -1634,6 +1652,18 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "NorCastWeather.us@HD": {
+   "chno": "531",
+   "name": "NorCast Weather",
+   "runs": 1,
+   "why": "not a playlist"
+  },
+  "OmideIranTV.us@SD": {
+   "chno": "1142",
+   "name": "Omid e Iran TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "PBCTVChannel20.us@SD": {
    "chno": "541",
    "name": "PBC TV Channel 20",
@@ -1777,6 +1807,12 @@
    "name": "Stryk TV",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
+  },
+  "T18.fr@HD": {
+   "chno": "175",
+   "name": "T18",
+   "runs": 1,
+   "why": "frozen"
   },
   "TCT.us@SD": {
    "chno": "1011",
@@ -2067,5 +2103,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-29T02:36:50"
+ "last_run": "2026-12-29T14:37:23"
 }
