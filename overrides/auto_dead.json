@@ -618,6 +618,12 @@
    "since": "2026-12-13",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "NoursatEnglish.lb@SD": {
+   "chno": "1154",
+   "name": "Noursat English",
+   "since": "2026-12-31",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "PBCTVChannel20.us@SD": {
    "chno": "541",
    "name": "PBC TV Channel 20",
@@ -1136,6 +1142,12 @@
    "runs": 3,
    "why": "variant HTTPError"
   },
+  "AdinkraTV.gh@SD": {
+   "chno": "1128",
+   "name": "Adinkra TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AfroMagicChannel.ci@SD": {
    "chno": "3796",
    "name": "Afro Magic Channel",
@@ -1149,10 +1161,10 @@
    "why": "frozen"
   },
   "AlMaarefTV.qa@SD": {
-   "chno": "256",
+   "chno": "258",
    "name": "Al Maaref TV",
-   "runs": 1,
-   "why": "variant HTTP 200"
+   "runs": 2,
+   "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "AlMasriyah.eg@SD": {
    "chno": "226",
@@ -1238,6 +1250,18 @@
    "runs": 3,
    "why": "frozen"
   },
+  "ChampionTV.ci@SD": {
+   "chno": "1072",
+   "name": "Champion TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "ChandelTV.tg@SD": {
+   "chno": "1094",
+   "name": "Chandel TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "ChannelS.bd@SD": {
    "chno": "1112",
    "name": "Channel S (Bangladesh)",
@@ -1310,12 +1334,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1009",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1326,6 +1344,12 @@
    "chno": "1084",
    "name": "Ev-tele",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "FORTTV.ug@SD": {
+   "chno": "1251",
+   "name": "FORT TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1344,6 +1368,12 @@
    "chno": "837",
    "name": "Fashion Finds",
    "runs": 3,
+   "why": "variant HTTPError"
+  },
+  "FazalTV.pk@SD": {
+   "chno": "1167",
+   "name": "Fazal TV",
+   "runs": 1,
    "why": "variant HTTPError"
   },
   "Fox.us@KCPQ": {
@@ -1376,6 +1406,12 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
   },
+  "GB380000473": {
+   "chno": "289",
+   "name": "Sports First TV",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
   "GBBB3800005QO": {
    "chno": "415",
    "name": "XITE Hits",
@@ -1387,6 +1423,12 @@
    "name": "GOD TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "GemsTV.uk@SD": {
+   "chno": "439",
+   "name": "Gems TV",
+   "runs": 1,
+   "why": "URLError: <urlopen error timed out>"
   },
   "GexTV.cr@HD": {
    "chno": "1203",
@@ -1436,23 +1478,35 @@
    "runs": 3,
    "why": "frozen"
   },
+  "HobbyMaker.uk@SD": {
+   "chno": "441",
+   "name": "Hobby Maker",
+   "runs": 1,
+   "why": "URLError: <urlopen error timed out>"
+  },
   "HypeVisualRadio.nl@SD": {
    "chno": "1206",
    "name": "Hype Visual Radio",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "IsaacTV.pk@SD": {
+   "chno": "1169",
+   "name": "Isaac TV",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
+  "JewelleryMaker.uk": {
+   "chno": "472",
+   "name": "Jewellery Maker",
+   "runs": 1,
+   "why": "URLError: <urlopen error timed out>"
+  },
   "JohnnyCarsonTV.us@SD": {
    "chno": "727",
    "name": "Johnny Carson TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "KIIOLD104.us@SD": {
-   "chno": "798",
-   "name": "KIIO-LD 10.4",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 503: Service Unavailable"
   },
   "KNXVTV611.us@HD": {
    "chno": "982",
@@ -1507,12 +1561,6 @@
    "name": "La Voz de Jesus HD",
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
-  },
-  "LauraDaveMediaTV.cm@SD": {
-   "chno": "1051",
-   "name": "Laura Dave Media TV",
-   "runs": 1,
-   "why": "frozen"
   },
   "LexTV.us@SD": {
    "chno": "522",
@@ -1707,21 +1755,21 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "NidaeAlIslamRadio.sa@SD": {
-   "chno": "222",
+   "chno": "224",
    "name": "Nidae AlIslam Radio",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "NorCastWeather.us@HD": {
-   "chno": "524",
+   "chno": "526",
    "name": "NorCast Weather",
-   "runs": 1,
+   "runs": 2,
    "why": "variant HTTP 200"
   },
   "NoursatEnglish.lb@SD": {
-   "chno": "1152",
+   "chno": "1154",
    "name": "Noursat English",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "PBCTVChannel20.us@SD": {
@@ -1749,14 +1797,14 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "QatarTelevision.qa@SD": {
-   "chno": "259",
+   "chno": "261",
    "name": "Qatar Television",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "QatarTelevision2.qa@SD": {
-   "chno": "260",
-   "name": "Qatar Television 2",
+  "RTNChicago.us@SD": {
+   "chno": "1195",
+   "name": "RTN Chicago",
    "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
@@ -1771,6 +1819,12 @@
    "name": "Radio Tele Puissance",
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "RadioTeleSentinel.us@SD": {
+   "chno": "1068",
+   "name": "Radio Tele Sentinel",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RakutenTVActionMovies.es@UK": {
    "chno": "362",
@@ -1904,12 +1958,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "TV3.gh@SD": {
-   "chno": "1256",
-   "name": "TV3 (Ghana)",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 502: Bad Gateway"
-  },
   "TVCBenin.bj@SD": {
    "chno": "1055",
    "name": "TVC Benin",
@@ -1953,9 +2001,9 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "TheIslamicNetwork.tt@SD": {
-   "chno": "1247",
+   "chno": "1249",
    "name": "The Islamic Network",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TomAndJerry.do@HD": {
@@ -2108,12 +2156,6 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
-  "TwojaTV.pl@SD": {
-   "chno": "1186",
-   "name": "Twoja.TV",
-   "runs": 1,
-   "why": "URLError: <urlopen error timed out>"
-  },
   "USBB800001O7": {
    "chno": "819",
    "name": "PBS Digital Studios",
@@ -2187,5 +2229,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-31T02:37:25"
+ "last_run": "2026-12-31T14:37:39"
 }
