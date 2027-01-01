@@ -96,6 +96,12 @@
    "since": "2026-10-13",
    "why": "frozen"
   },
+  "AlMaarefTV.qa@SD": {
+   "chno": "258",
+   "name": "Al Maaref TV",
+   "since": "2027-01-01",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AlMasriyah.eg@SD": {
    "chno": "226",
    "name": "Al Masriyah",
@@ -618,6 +624,12 @@
    "since": "2026-12-13",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
+  "NidaeAlIslamRadio.sa@SD": {
+   "chno": "224",
+   "name": "Nidae AlIslam Radio",
+   "since": "2027-01-01",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "NoursatEnglish.lb@SD": {
    "chno": "1154",
    "name": "Noursat English",
@@ -646,6 +658,12 @@
    "chno": "1698",
    "name": "QVC UK Ⓢ",
    "since": "2026-10-27",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "QatarTelevision.qa@SD": {
+   "chno": "261",
+   "name": "Qatar Television",
+   "since": "2027-01-01",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTVBasseTerre.gp@SD": {
@@ -834,6 +852,12 @@
    "since": "2026-10-21",
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
+  "TheIslamicNetwork.tt@SD": {
+   "chno": "1248",
+   "name": "The Islamic Network",
+   "since": "2027-01-01",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "TomAndJerry.do@HD": {
    "chno": "1208",
    "name": "Tom And Jerry",
@@ -1002,12 +1026,6 @@
    "since": "2026-10-22",
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "ViaMatele.fr@SD": {
-   "chno": "180",
-   "name": "ViaMatele",
-   "since": "2026-12-27",
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "VietnamToday.vn@HD": {
    "chno": "1277",
    "name": "Vietnam Today",
@@ -1145,7 +1163,7 @@
   "AdinkraTV.gh@SD": {
    "chno": "1128",
    "name": "Adinkra TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AfroMagicChannel.ci@SD": {
@@ -1163,8 +1181,14 @@
   "AlMaarefTV.qa@SD": {
    "chno": "258",
    "name": "Al Maaref TV",
+   "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
    "runs": 2,
-   "why": "HTTPError: HTTP Error 403: Forbidden"
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
    "chno": "226",
@@ -1226,6 +1250,30 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "CANTV19.us@SD": {
+   "chno": "911",
+   "name": "CAN TV19",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "CANTV21.us@SD": {
+   "chno": "912",
+   "name": "CAN TV21",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "CANTV27.us@SD": {
+   "chno": "913",
+   "name": "CAN TV27",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "CANTV36.us@SD": {
+   "chno": "914",
+   "name": "CAN TV36",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "CBS.us@KCCI": {
    "chno": "2292",
    "name": "CBS KCCI",
@@ -1250,16 +1298,16 @@
    "runs": 3,
    "why": "frozen"
   },
-  "ChampionTV.ci@SD": {
-   "chno": "1072",
-   "name": "Champion TV",
+  "CatholicFaithNetwork.us@SD": {
+   "chno": "863",
+   "name": "Catholic Faith Network",
    "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "ChandelTV.tg@SD": {
    "chno": "1094",
    "name": "Chandel TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "ChannelS.bd@SD": {
@@ -1334,6 +1382,12 @@
    "runs": 3,
    "why": "frozen"
   },
+  "EbS.be@SD": {
+   "chno": "1011",
+   "name": "EbS",
+   "runs": 1,
+   "why": "frozen"
+  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
@@ -1344,12 +1398,6 @@
    "chno": "1084",
    "name": "Ev-tele",
    "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "FORTTV.ug@SD": {
-   "chno": "1251",
-   "name": "FORT TV",
-   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1371,9 +1419,9 @@
    "why": "variant HTTPError"
   },
   "FazalTV.pk@SD": {
-   "chno": "1167",
+   "chno": "1166",
    "name": "Fazal TV",
-   "runs": 1,
+   "runs": 2,
    "why": "variant HTTPError"
   },
   "Fox.us@KCPQ": {
@@ -1406,12 +1454,6 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -2] Name does not resolve>"
   },
-  "GB380000473": {
-   "chno": "289",
-   "name": "Sports First TV",
-   "runs": 1,
-   "why": "variant HTTPError"
-  },
   "GBBB3800005QO": {
    "chno": "415",
    "name": "XITE Hits",
@@ -1423,12 +1465,6 @@
    "name": "GOD TV",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "GemsTV.uk@SD": {
-   "chno": "439",
-   "name": "Gems TV",
-   "runs": 1,
-   "why": "URLError: <urlopen error timed out>"
   },
   "GexTV.cr@HD": {
    "chno": "1203",
@@ -1478,12 +1514,6 @@
    "runs": 3,
    "why": "frozen"
   },
-  "HobbyMaker.uk@SD": {
-   "chno": "441",
-   "name": "Hobby Maker",
-   "runs": 1,
-   "why": "URLError: <urlopen error timed out>"
-  },
   "HypeVisualRadio.nl@SD": {
    "chno": "1206",
    "name": "Hype Visual Radio",
@@ -1491,16 +1521,10 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "IsaacTV.pk@SD": {
-   "chno": "1169",
+   "chno": "1168",
    "name": "Isaac TV",
-   "runs": 1,
+   "runs": 2,
    "why": "variant HTTPError"
-  },
-  "JewelleryMaker.uk": {
-   "chno": "472",
-   "name": "Jewellery Maker",
-   "runs": 1,
-   "why": "URLError: <urlopen error timed out>"
   },
   "JohnnyCarsonTV.us@SD": {
    "chno": "727",
@@ -1512,6 +1536,12 @@
    "chno": "982",
    "name": "KNXV-TV 61.1",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "KRCTV.ug@SD": {
+   "chno": "1251",
+   "name": "KRC TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KTV2.kw@SD": {
@@ -1757,14 +1787,8 @@
   "NidaeAlIslamRadio.sa@SD": {
    "chno": "224",
    "name": "Nidae AlIslam Radio",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "NorCastWeather.us@HD": {
-   "chno": "526",
-   "name": "NorCast Weather",
-   "runs": 2,
-   "why": "variant HTTP 200"
   },
   "NoursatEnglish.lb@SD": {
    "chno": "1154",
@@ -1799,19 +1823,25 @@
   "QatarTelevision.qa@SD": {
    "chno": "261",
    "name": "Qatar Television",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RTNChicago.us@SD": {
-   "chno": "1195",
+   "chno": "1194",
    "name": "RTN Chicago",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTVBasseTerre.gp@SD": {
    "chno": "1064",
    "name": "Radio TV Basse-Terre",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "RadioTeleHit.ht@SD": {
+   "chno": "1067",
+   "name": "Radio Tele Hit",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTelePuissance.us@SD": {
@@ -1823,7 +1853,7 @@
   "RadioTeleSentinel.us@SD": {
    "chno": "1068",
    "name": "Radio Tele Sentinel",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RakutenTVActionMovies.es@UK": {
@@ -2001,9 +2031,9 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
   "TheIslamicNetwork.tt@SD": {
-   "chno": "1249",
+   "chno": "1248",
    "name": "The Islamic Network",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TomAndJerry.do@HD": {
@@ -2174,17 +2204,17 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "ViaMatele.fr@SD": {
-   "chno": "180",
-   "name": "ViaMatele",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "VietnamToday.vn@HD": {
    "chno": "1277",
    "name": "Vietnam Today",
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "WATCDT572.us@HD": {
+   "chno": "957",
+   "name": "WATC-DT 57.2",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "WantedDeadorAlive.us@SD": {
    "chno": "673",
@@ -2229,5 +2259,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2026-12-31T14:37:39"
+ "last_run": "2027-01-01T02:37:33"
 }
