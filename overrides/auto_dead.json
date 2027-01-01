@@ -84,6 +84,12 @@
    "since": "2026-10-13",
    "why": "variant HTTPError"
   },
+  "AdinkraTV.gh@SD": {
+   "chno": "1126",
+   "name": "Adinkra TV",
+   "since": "2027-01-01",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "AfroMagicChannel.ci@SD": {
    "chno": "3796",
    "name": "Afro Magic Channel",
@@ -96,9 +102,9 @@
    "since": "2026-10-13",
    "why": "frozen"
   },
-  "AlMaarefTV.qa@SD": {
-   "chno": "258",
-   "name": "Al Maaref TV",
+  "AlMaghribia.ma": {
+   "chno": "18",
+   "name": "Al Maghribia HD (backup)",
    "since": "2027-01-01",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
@@ -288,6 +294,12 @@
    "since": "2026-12-19",
    "why": "variant HTTPError"
   },
+  "FazalTV.pk@SD": {
+   "chno": "1164",
+   "name": "Fazal TV",
+   "since": "2027-01-01",
+   "why": "variant HTTPError"
+  },
   "Fox.us@KCPQ": {
    "chno": "990",
    "name": "Fox (United States) KCPQ",
@@ -383,6 +395,12 @@
    "name": "Hype Visual Radio",
    "since": "2026-12-04",
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "IsaacTV.pk@SD": {
+   "chno": "1166",
+   "name": "Isaac TV",
+   "since": "2027-01-01",
+   "why": "variant HTTPError"
   },
   "JohnnyCarsonTV.us@SD": {
    "chno": "727",
@@ -666,6 +684,12 @@
    "since": "2027-01-01",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "RTNChicago.us@SD": {
+   "chno": "1192",
+   "name": "RTN Chicago",
+   "since": "2027-01-01",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "RadioTVBasseTerre.gp@SD": {
    "chno": "1064",
    "name": "Radio TV Basse-Terre",
@@ -677,6 +701,12 @@
    "name": "Radio Tele Puissance",
    "since": "2026-11-18",
    "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "RadioTeleSentinel.us@SD": {
+   "chno": "1066",
+   "name": "Radio Tele Sentinel",
+   "since": "2027-01-01",
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RakutenTVActionMovies.es@UK": {
    "chno": "362",
@@ -851,12 +881,6 @@
    "name": "Terra Mater WILD English",
    "since": "2026-10-21",
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
-  },
-  "TheIslamicNetwork.tt@SD": {
-   "chno": "1248",
-   "name": "The Islamic Network",
-   "since": "2027-01-01",
-   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "TomAndJerry.do@HD": {
    "chno": "1208",
@@ -1161,9 +1185,9 @@
    "why": "variant HTTPError"
   },
   "AdinkraTV.gh@SD": {
-   "chno": "1128",
+   "chno": "1126",
    "name": "Adinkra TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AfroMagicChannel.ci@SD": {
@@ -1178,16 +1202,10 @@
    "runs": 3,
    "why": "frozen"
   },
-  "AlMaarefTV.qa@SD": {
-   "chno": "258",
-   "name": "Al Maaref TV",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "AlMaghribia.ma": {
    "chno": "18",
    "name": "Al Maghribia HD (backup)",
-   "runs": 2,
+   "runs": 4,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "AlMasriyah.eg@SD": {
@@ -1251,27 +1269,27 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CANTV19.us@SD": {
-   "chno": "911",
+   "chno": "909",
    "name": "CAN TV19",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CANTV21.us@SD": {
-   "chno": "912",
+   "chno": "910",
    "name": "CAN TV21",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CANTV27.us@SD": {
-   "chno": "913",
+   "chno": "911",
    "name": "CAN TV27",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CANTV36.us@SD": {
-   "chno": "914",
+   "chno": "912",
    "name": "CAN TV36",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "CBS.us@KCCI": {
@@ -1298,16 +1316,10 @@
    "runs": 3,
    "why": "frozen"
   },
-  "CatholicFaithNetwork.us@SD": {
-   "chno": "863",
-   "name": "Catholic Faith Network",
+  "CapuchinTV.ke@SD": {
+   "chno": "1148",
+   "name": "Capuchin TV",
    "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "ChandelTV.tg@SD": {
-   "chno": "1094",
-   "name": "Chandel TV",
-   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "ChannelS.bd@SD": {
@@ -1382,22 +1394,34 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1011",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "Equidia.fr@SD": {
+   "chno": "45",
+   "name": "Equidia",
+   "runs": 1,
+   "why": "variant HTTPError"
+  },
   "Evtele.cg@SD": {
    "chno": "1084",
    "name": "Ev-tele",
    "runs": 3,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "ExtremaTV.us@SD": {
+   "chno": "969",
+   "name": "Extrema TV (United States)",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "FORTTV.ug@SD": {
+   "chno": "1247",
+   "name": "FORT TV",
+   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1419,9 +1443,9 @@
    "why": "variant HTTPError"
   },
   "FazalTV.pk@SD": {
-   "chno": "1166",
+   "chno": "1164",
    "name": "Fazal TV",
-   "runs": 2,
+   "runs": 3,
    "why": "variant HTTPError"
   },
   "Fox.us@KCPQ": {
@@ -1521,9 +1545,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "IsaacTV.pk@SD": {
-   "chno": "1168",
+   "chno": "1166",
    "name": "Isaac TV",
-   "runs": 2,
+   "runs": 3,
    "why": "variant HTTPError"
   },
   "JohnnyCarsonTV.us@SD": {
@@ -1539,9 +1563,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KRCTV.ug@SD": {
-   "chno": "1251",
+   "chno": "1248",
    "name": "KRC TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "KTV2.kw@SD": {
@@ -1790,6 +1814,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "NorCastWeather.us@HD": {
+   "chno": "524",
+   "name": "NorCast Weather",
+   "runs": 1,
+   "why": "variant HTTP 200"
+  },
   "NoursatEnglish.lb@SD": {
    "chno": "1154",
    "name": "Noursat English",
@@ -1827,21 +1857,15 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RTNChicago.us@SD": {
-   "chno": "1194",
+   "chno": "1192",
    "name": "RTN Chicago",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTVBasseTerre.gp@SD": {
    "chno": "1064",
    "name": "Radio TV Basse-Terre",
    "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "RadioTeleHit.ht@SD": {
-   "chno": "1067",
-   "name": "Radio Tele Hit",
-   "runs": 1,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTelePuissance.us@SD": {
@@ -1851,9 +1875,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "RadioTeleSentinel.us@SD": {
-   "chno": "1068",
+   "chno": "1066",
    "name": "Radio Tele Sentinel",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RakutenTVActionMovies.es@UK": {
@@ -2030,12 +2054,6 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   },
-  "TheIslamicNetwork.tt@SD": {
-   "chno": "1248",
-   "name": "The Islamic Network",
-   "runs": 3,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "TomAndJerry.do@HD": {
    "chno": "1208",
    "name": "Tom And Jerry",
@@ -2210,12 +2228,6 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
-  "WATCDT572.us@HD": {
-   "chno": "957",
-   "name": "WATC-DT 57.2",
-   "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
   "WantedDeadorAlive.us@SD": {
    "chno": "673",
    "name": "Wanted: Dead or Alive",
@@ -2259,5 +2271,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2027-01-01T02:37:33"
+ "last_run": "2027-01-01T14:37:57"
 }
