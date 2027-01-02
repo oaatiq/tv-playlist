@@ -294,6 +294,12 @@
    "since": "2026-12-14",
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "ExtremaTV.us@SD": {
+   "chno": "968",
+   "name": "Extrema TV (United States)",
+   "since": "2027-01-02",
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "FRBC4700001XG": {
    "chno": "1072",
    "name": "Génération Sitcoms",
@@ -659,6 +665,12 @@
    "name": "Newsy",
    "since": "2026-12-13",
    "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "NorCastWeather.us@HD": {
+   "chno": "526",
+   "name": "NorCast Weather",
+   "since": "2027-01-02",
+   "why": "variant HTTP 200"
   },
   "NoursatEnglish.lb@SD": {
    "chno": "1154",
@@ -1316,17 +1328,17 @@
    "runs": 3,
    "why": "frozen"
   },
-  "CapuchinTV.ke@SD": {
-   "chno": "1145",
-   "name": "Capuchin TV",
+  "CatholicFaithNetwork.us@SD": {
+   "chno": "864",
+   "name": "Catholic Faith Network",
    "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
-  "CatholicFaithNetwork.us@SD": {
-   "chno": "860",
-   "name": "Catholic Faith Network",
+  "ChampionTV.ci@SD": {
+   "chno": "1068",
+   "name": "Champion TV",
    "runs": 1,
-   "why": "HTTPError: HTTP Error 404: Not Found"
+   "why": "not a playlist"
   },
   "ChannelS.bd@SD": {
    "chno": "1112",
@@ -1351,12 +1363,6 @@
    "name": "Cold Case Files",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "Create.us@WMPT": {
-   "chno": "785",
-   "name": "Create WMPT",
-   "runs": 1,
-   "why": "variant HTTPError"
   },
   "D3TV.ml@SD": {
    "chno": "1166",
@@ -1406,17 +1412,17 @@
    "runs": 3,
    "why": "frozen"
   },
-  "EbS.be@SD": {
-   "chno": "1008",
-   "name": "EbS",
-   "runs": 1,
-   "why": "frozen"
-  },
   "EbonyTVbyLionsgate.us@SD": {
    "chno": "675",
    "name": "Ebony TV by Lionsgate",
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "Esaie45Tele.cg@SD": {
+   "chno": "1078",
+   "name": "Esaie 45 Tele",
+   "runs": 1,
+   "why": "not a playlist"
   },
   "Evtele.cg@SD": {
    "chno": "1084",
@@ -1427,13 +1433,7 @@
   "ExtremaTV.us@SD": {
    "chno": "968",
    "name": "Extrema TV (United States)",
-   "runs": 2,
-   "why": "HTTPError: HTTP Error 404: Not Found"
-  },
-  "FORTTV.ug@SD": {
-   "chno": "1242",
-   "name": "FORT TV",
-   "runs": 2,
+   "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "FRBC4700001XG": {
@@ -1538,6 +1538,12 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "HSN.us@West": {
+   "chno": "835",
+   "name": "HSN West",
+   "runs": 1,
+   "why": "frozen"
+  },
   "HardKnocksFightingChampionship.pl@SD": {
    "chno": "3935",
    "name": "Hard Knocks Fighting Championship",
@@ -1622,6 +1628,12 @@
    "runs": 3,
    "why": "URLError: <urlopen error [Errno 111] Connection refused>"
   },
+  "LakeHavasuCity4.us@SD": {
+   "chno": "516",
+   "name": "Lake Havasu City 4",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
+  },
   "LexTV.us@SD": {
    "chno": "522",
    "name": "Lex TV",
@@ -1646,11 +1658,23 @@
    "runs": 3,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
+  "LollywoodHDTV.cd@SD": {
+   "chno": "1052",
+   "name": "Lollywood HD TV",
+   "runs": 1,
+   "why": "not a playlist"
+  },
   "MBCLoud.sa@SD": {
    "chno": "1231",
    "name": "MBC Loud",
    "runs": 3,
    "why": "HTTPError: HTTP Error 403: Forbidden"
+  },
+  "MahaasinTV.tz@SD": {
+   "chno": "1220",
+   "name": "Mahaasin TV",
+   "runs": 1,
+   "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "MasterChefsAcademyTV.uk@HD": {
    "chno": "1129",
@@ -1815,9 +1839,9 @@
    "why": "HTTPError: HTTP Error 403: Forbidden"
   },
   "NorCastWeather.us@HD": {
-   "chno": "523",
+   "chno": "526",
    "name": "NorCast Weather",
-   "runs": 2,
+   "runs": 3,
    "why": "variant HTTP 200"
   },
   "NoursatEnglish.lb@SD": {
@@ -1827,9 +1851,9 @@
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "OCNTV.us@SD": {
-   "chno": "887",
+   "chno": "891",
    "name": "OCN TV",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "PBCTVChannel20.us@SD": {
@@ -1871,7 +1895,7 @@
   "RadioTeleHit.ht@SD": {
    "chno": "1064",
    "name": "Radio Tele Hit",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "RadioTelePuissance.us@SD": {
@@ -2237,7 +2261,7 @@
   "WATCDT572.us@HD": {
    "chno": "954",
    "name": "WATC-DT 57.2",
-   "runs": 1,
+   "runs": 2,
    "why": "HTTPError: HTTP Error 404: Not Found"
   },
   "WantedDeadorAlive.us@SD": {
@@ -2283,5 +2307,5 @@
    "why": "URLError: <urlopen error [Errno -5] Name has no usable address>"
   }
  },
- "last_run": "2027-01-02T02:37:29"
+ "last_run": "2027-01-02T14:37:34"
 }
